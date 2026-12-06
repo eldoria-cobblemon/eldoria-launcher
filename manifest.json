@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "seq": 533,
- "publicadoEm": "2026-12-06T01:21:31.470Z",
+ "seq": 534,
+ "publicadoEm": "2026-12-06T01:55:07.787Z",
  "servidor": {
   "nome": "ASTREA COBBLEMON",
   "endereco": "82.27.38.152:25565"
@@ -103,7 +103,19 @@
   "versao": "0.6.11",
   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-Setup-0.6.11.exe",
   "sha256": "30791f5db3e8ee9c178b91b762082c66b2a93e30fae2d21fb5a249994fc97cc3",
-  "size": 128152943
+  "size": 128152943,
+  "mac": {
+   "mac-arm64": {
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac-arm64.zip",
+    "sha256": "80cd1feed9a9d6462bfa2fc0fa39acfca2fe68c752b89c7ac53d7ec575e34342",
+    "size": 146674544
+   },
+   "mac-x64": {
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac-x64.zip",
+    "sha256": "87689e13695d3a1005d01b6e3a4c09ae683db1a06bbaf6fcea4234d059f0d954",
+    "size": 152356677
+   }
+  }
  },
  "pastasGerenciadas": [
   "mods"
