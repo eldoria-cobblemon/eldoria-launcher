@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "seq": 537,
- "publicadoEm": "2026-12-06T03:00:15.848Z",
+ "seq": 538,
+ "publicadoEm": "2026-12-06T03:08:11.608Z",
  "servidor": {
   "nome": "ASTREA COBBLEMON",
   "endereco": "82.27.38.152:25565"
@@ -121,6 +121,11 @@
     "sha256": "a532dd3fce7f7079f277426c27a4f157f78a9b70c7af69288dd69b4d81ff316a",
     "size": 248030449
    }
+  },
+  "linux": {
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-linux.AppImage",
+   "sha256": "be3dcb49b18b5e59ac936334321f81375760c0dea50d91c5a4bd8a232ed0acf4",
+   "size": 133692849
   }
  },
  "pastasGerenciadas": [
