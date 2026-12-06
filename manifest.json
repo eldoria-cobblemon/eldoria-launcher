@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "seq": 535,
- "publicadoEm": "2026-12-06T01:56:56.973Z",
+ "seq": 536,
+ "publicadoEm": "2026-12-06T02:47:29.782Z",
  "servidor": {
   "nome": "ASTREA COBBLEMON",
   "endereco": "82.27.38.152:25565"
@@ -106,14 +106,14 @@
   "size": 128152943,
   "mac": {
    "mac-arm64": {
-    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac-arm64.zip",
-    "sha256": "80cd1feed9a9d6462bfa2fc0fa39acfca2fe68c752b89c7ac53d7ec575e34342",
-    "size": 146674544
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac.zip",
+    "sha256": "a532dd3fce7f7079f277426c27a4f157f78a9b70c7af69288dd69b4d81ff316a",
+    "size": 248030449
    },
    "mac-x64": {
-    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac-x64.zip",
-    "sha256": "87689e13695d3a1005d01b6e3a4c09ae683db1a06bbaf6fcea4234d059f0d954",
-    "size": 152356677
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.11/AstreaLauncher-mac.zip",
+    "sha256": "a532dd3fce7f7079f277426c27a4f157f78a9b70c7af69288dd69b4d81ff316a",
+    "size": 248030449
    }
   }
  },
