@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "seq": 536,
- "publicadoEm": "2026-12-06T02:47:29.782Z",
+ "seq": 537,
+ "publicadoEm": "2026-12-06T03:00:15.848Z",
  "servidor": {
   "nome": "ASTREA COBBLEMON",
   "endereco": "82.27.38.152:25565"
@@ -96,6 +96,12 @@
    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_mac_hotspot_21.0.13.1_2.tar.gz",
    "sha256": "10cee6ba4cd83fd4613a3f0bb3ef9dddd68c68d5f3ccfcc7e456707c9e1eafe0",
    "size": 41907486,
+   "versao": "jdk-21.0.13.1+2"
+  },
+  "linux-x64": {
+   "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_linux_hotspot_21.0.13.1_2.tar.gz",
+   "sha256": "18f44fab9065217f3ba61d0eef8a7b5f3c3713aa7293001b0d4ac10ede3850f0",
+   "size": 52190567,
    "versao": "jdk-21.0.13.1+2"
   }
  },
