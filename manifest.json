@@ -1,0 +1,1420 @@
+{
+ "formato": 1,
+ "seq": 755,
+ "publicadoEm": "2027-01-02T17:57:45.950Z",
+ "servidor": {
+  "nome": "ASTREA COBBLEMON",
+  "endereco": "82.27.38.152:25565"
+ },
+ "minecraft": {
+  "versao": "1.21.1",
+  "urlVersao": "https://piston-meta.mojang.com/v1/packages/3db6737517608bbcc32910cb67f8c0db02d3e688/1.21.1.json",
+  "sha1Versao": "3db6737517608bbcc32910cb67f8c0db02d3e688"
+ },
+ "fabric": {
+  "loader": "0.18.4",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "argsJvm": [
+   "-XX:+UnlockDiagnosticVMOptions",
+   "-XX:-UseBASE64Intrinsics",
+   "-DFabricMcEmu= net.minecraft.client.main.Main "
+  ],
+  "argsJogo": [],
+  "bibliotecas": [
+   {
+    "nome": "org.ow2.asm:asm:9.9",
+    "caminho": "org/ow2/asm/asm/9.9/asm-9.9.jar",
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.9/asm-9.9.jar",
+    "sha1": "c29635c8a7afa03d74b33c1884df8abb2b3f3dcc",
+    "size": 126122
+   },
+   {
+    "nome": "org.ow2.asm:asm-analysis:9.9",
+    "caminho": "org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar",
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar",
+    "sha1": "0bf4fa6e66638851c1cd22c2caea0c3ee5d5f437",
+    "size": 35149
+   },
+   {
+    "nome": "org.ow2.asm:asm-commons:9.9",
+    "caminho": "org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar",
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar",
+    "sha1": "db9165a3bf908ded6b08612d583a15d1d0c7bda0",
+    "size": 74348
+   },
+   {
+    "nome": "org.ow2.asm:asm-tree:9.9",
+    "caminho": "org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar",
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar",
+    "sha1": "f8de6eead6d24dd0f45bd065bbe112b2cda6ea21",
+    "size": 51947
+   },
+   {
+    "nome": "org.ow2.asm:asm-util:9.9",
+    "caminho": "org/ow2/asm/asm-util/9.9/asm-util-9.9.jar",
+    "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar",
+    "sha1": "42fdfc0508b43807c8078d6e82ecff2ce2112ae8",
+    "size": 94565
+   },
+   {
+    "nome": "net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7",
+    "caminho": "net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar",
+    "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar",
+    "sha1": "cf31463202f72d03b0ef1e1e38e8ee71b7faaab6",
+    "size": 1505269
+   },
+   {
+    "nome": "net.fabricmc:intermediary:1.21.1",
+    "caminho": "net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar",
+    "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar",
+    "sha1": "4b96f58657aa282efa6bb8ae9369c2d42cf96e8c",
+    "size": 657725
+   },
+   {
+    "nome": "net.fabricmc:fabric-loader:0.18.4",
+    "caminho": "net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar",
+    "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar",
+    "sha1": "dc4682125d5db647d6ce80a98b98945835adcd4b",
+    "size": 1944518
+   }
+  ]
+ },
+ "java": {
+  "windows-x64": {
+   "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+   "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+   "size": 49108427,
+   "versao": "jdk-21.0.13.1+2"
+  },
+  "mac-arm64": {
+   "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_mac_hotspot_21.0.13.1_2.tar.gz",
+   "sha256": "848feb1906c7de79de4f8391636042193fbd46eff86e26299506c4656f62c260",
+   "size": 47946379,
+   "versao": "jdk-21.0.13.1+2"
+  },
+  "mac-x64": {
+   "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_mac_hotspot_21.0.13.1_2.tar.gz",
+   "sha256": "10cee6ba4cd83fd4613a3f0bb3ef9dddd68c68d5f3ccfcc7e456707c9e1eafe0",
+   "size": 41907486,
+   "versao": "jdk-21.0.13.1+2"
+  },
+  "linux-x64": {
+   "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_linux_hotspot_21.0.13.1_2.tar.gz",
+   "sha256": "18f44fab9065217f3ba61d0eef8a7b5f3c3713aa7293001b0d4ac10ede3850f0",
+   "size": 52190567,
+   "versao": "jdk-21.0.13.1+2"
+  }
+ },
+ "launcher": {
+  "versao": "0.6.17",
+  "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.17/AstreaLauncher-Setup-0.6.17.exe",
+  "sha256": "ef18e30f93236a3c95f47dfa2a9e4bf9336f7903fcfd818e8a21fb956bff42f4",
+  "size": 128161006,
+  "mac": {
+   "mac-arm64": {
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.17/AstreaLauncher-mac.zip",
+    "sha256": "ab19e07ec69ba0f67f2e185606dcf2972c222dbcd20ed0def4fbc94a11db7061",
+    "size": 248038733
+   },
+   "mac-x64": {
+    "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.17/AstreaLauncher-mac.zip",
+    "sha256": "ab19e07ec69ba0f67f2e185606dcf2972c222dbcd20ed0def4fbc94a11db7061",
+    "size": 248038733
+   }
+  },
+  "linux": {
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/v0.6.17/AstreaLauncher-linux.AppImage",
+   "sha256": "d0bd11ab6b1f05f4037dc2a58203c059d3406e41c8b05f5ff4a1d607bcd7d672",
+   "size": 133700992
+  }
+ },
+ "pastasGerenciadas": [
+  "mods"
+ ],
+ "resourcepacksAtivos": [
+  "CCC_2.1.zip",
+  "Cobblemon Sandshrew Safety Patch.zip",
+  "ASTREA COBBLEMON.zip",
+  "Maxi's-JM+CM_Pixel-U11.zip"
+ ],
+ "resourcepacksOrdem": [
+  "vanilla",
+  "fabric",
+  "black_icons",
+  "cobblemon:gyaradosjump",
+  "cobblemon:regionbiasforms",
+  "cobblemon:uniqueshinyforms",
+  "file/CCC_2.1.zip",
+  "file/Cobblemon Sandshrew Safety Patch.zip",
+  "file/ASTREA COBBLEMON.zip",
+  "file/Maxi's-JM+CM_Pixel-U11.zip",
+  "mega_showdown:gyaradosjumpingmega",
+  "mega_showdown:regionbiasmsd",
+  "lootr:old_textures",
+  "cobbreeding:pasturefix",
+  "cobbreeding:coloredeggs"
+ ],
+ "shaderPadrao": "Fantasy Shaders Reimagined v1.1.zip",
+ "visual": {
+  "acento": null,
+  "tema": null
+ },
+ "arquivos": [
+  {
+   "caminho": "mods/BadOptimizations-2.4.1-1.21.1.jar",
+   "sha256": "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar",
+   "size": 283566,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+   "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+   "sha256": "f9ec9dc6508b20d32a3c770ecc77641e8f87c98e298d58e2757a6ef14abbb457",
+   "size": 52188,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/s7N7AsqL/versions/NQdxKsW7/CobbleDollars-fabric-2.0.0%2BBeta-6.1%2B1.21.1.jar",
+   "sha256": "a007523e2dd8c6f47edc914d33d26ad0a860a0124038e1ec6303a593a919c1b4",
+   "size": 500815,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/Cobblemon-fabric-1.8.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/gBW3vLC7/Cobblemon-fabric-1.8.1%2B1.21.1.jar",
+   "sha256": "4d90ba6775e3a332aad9d5e49a9f6366f973b3e1a12e0004d22ce21c600eebc5",
+   "size": 137391338,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/Cobbreeding-fabric-2.3.0.jar",
+   "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/dED6lApR/Cobbreeding-fabric-2.3.0.jar",
+   "sha256": "1643f2fa2ac80d7cb4a176e220020e4699263e2ce93b15a62963e57e325d9907",
+   "size": 475711,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/CustomNPCs-Unofficial-Fabric-1.21.1.20260521.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-1b71d8d1f6d0664e6cab4488.bin",
+   "sha256": "f84db0d034b53dccb3d95cd7a1b1d1717105c20adb5164662dd42a8c5e3cf507",
+   "size": 13046471,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "bd7201973617408f0b1af16f74b5d7537c4b0cfcdd20559e2ec74a2b6b3f0756",
+    "size": 13046503
+   }
+  },
+  {
+   "caminho": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+   "size": 633065,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/ImmediatelyFast-Fabric-1.6.14+1.21.1.jar",
+   "sha256": "b35d2f212eca85102a74830f901d5e5b60b6dc3d0f803a06074517a15ed7520f",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/7XKnsIC8/ImmediatelyFast-Fabric-1.6.14%2B1.21.1.jar",
+   "size": 340166,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.6 (1).jar",
+   "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/h1db7jG7/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar",
+   "sha256": "b69ac6f98e99042d6edd755242bf76d35eea4342559d2b1d88160e556c629177",
+   "size": 1331935,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+   "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
+   "size": 740746,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/accessories-fabric-1.1.0-beta.53+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/Xlt4eWBe/accessories-fabric-1.1.0-beta.53%2B1.21.1.jar",
+   "sha256": "51e6f6d52cb2523199ad36e5bc04802230f86904c35ac3dbf36e59c86b2c30d1",
+   "size": 1095802,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/additional_rpg_jewelry-fabric-2.3.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/rULzJh3O/versions/b9plbkCS/additional_rpg_jewelry-fabric-2.3.0%2B1.21.1.jar",
+   "sha256": "67182980345ee600bf556e096140025adc35c814a3e238ec38ce3baeef8ec41f",
+   "size": 272256,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
+   "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
+   "size": 1082585,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/archers-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/EQDvZ5hx/archers-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "b7afe290305e1e54f94eb70ddbd1b53af0a1682e5951ea24ed59bb28b6872996",
+   "size": 920977,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/archers_expansion-fabric-2.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/1BHIIm4m/versions/AzQF18oI/archers_expansion-fabric-2.1.0%2B1.21.1.jar",
+   "sha256": "37d02e46a88db158cacce40dded356a61cf85f568f3627606683d9b279ea3753",
+   "size": 994681,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/architectury-13.0.11-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Pzc2FP5K/architectury-13.0.11-fabric.jar",
+   "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
+   "size": 600921,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/armory-fabric-1.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PJvJUdGw/versions/dUXTUkG9/armory-fabric-1.5.0%2B1.21.1.jar",
+   "sha256": "f9aa50af761156e8d1feb6fbf16267dc7fa4eb1d905cb47d64f42f917cd2616a",
+   "size": 672634,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/arsenal-fabric-1.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/LiP9Q3KV/versions/uUEYqOXk/arsenal-fabric-1.5.0%2B1.21.1.jar",
+   "sha256": "b5db3c2653133e4a8ea94523bd60f92b961f59d47fbb377220fc69a20a9dd8ad",
+   "size": 1235921,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/astrea-anticheat-0.1.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-a108fde6c78d8b403af549b7.bin",
+   "sha256": "3a783be9a5b0dc5f034595807c6e70592d12df95df78512fa2b2e63cdaa59bf6",
+   "size": 8068,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "c76584b244fb0a4379c0005041d8eec4ebb6944b6eb66c775ba1dd2864f64358",
+    "size": 8100
+   }
+  },
+  {
+   "caminho": "mods/astrea-armas-0.1.2.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-5c5930d0eb079a8addf9f6c4.bin",
+   "sha256": "d94e5365e26994d3d7eb8425e72b27e14396ce10b944269d3d5d720ab81b3ce1",
+   "size": 12979,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "b273628c7f8bf0925587bcec96c2345a3010244e9d3c5c90b53331fd911d99f9",
+    "size": 13011
+   }
+  },
+  {
+   "caminho": "mods/astrea-arranque-0.1.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-453616b07cea2c93213839da.bin",
+   "sha256": "1786d4374b0cfaa54d260e46d2fd849c19b1e58498f510270c3cc5de94b82a84",
+   "size": 12206,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "7a9fed41ec8990ce1ab6b700f13f3e13c479d158583507bc7763b0b9bb614dc4",
+    "size": 12238
+   }
+  },
+  {
+   "caminho": "mods/astrea-batalha-ui-0.1.3-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-9973284ce3f6d86b03486fbf.bin",
+   "sha256": "68856b4d1d3570cf387bae1e9a331c5b3d38bfb23851f1c536a6fc1f9b91e457",
+   "size": 239125,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "fa1718aaab31132d661fdb21af7e3c330124adfa4503407eb03de75733ee3108",
+    "size": 239157
+   }
+  },
+  {
+   "caminho": "mods/astrea-blindagem-0.1.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-eda1bd25aad8cae47de86f7a.bin",
+   "sha256": "014fc001d2c79492758810114d540cf6b1408e71e7060dfeb8666801ed4b55b5",
+   "size": 23620,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "33832013499ea4c626f6b2d6828a08ccec54cef922cae5c7df8905fca5cb1c9f",
+    "size": 23652
+   }
+  },
+  {
+   "caminho": "mods/astrea-bossbar-ui-0.4.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-ddd86bbf129e9e49d6398c45.bin",
+   "sha256": "6e019f41139ccc653e742c74eb44d11ba952ddd8a5309c12930935d2a1f51ca0",
+   "size": 78523,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "dff3ad0473f979b6829988cda30a9d15029225cafd117b6db2a8e2e2e24c9c2a",
+    "size": 78555
+   }
+  },
+  {
+   "caminho": "mods/astrea-calendario-ui-0.7.2-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-76f1968f35debcc19ad62092.bin",
+   "sha256": "1b78dca85c768e1aa111b86de66b9b69a8f6e46b4282d8b14542fdb3a09bf6ce",
+   "size": 49437,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "f0b9065d674a3b1d14c009552af6f3d50f070a1f8b9c3b4676a48c2cbf53a0e4",
+    "size": 49469
+   }
+  },
+  {
+   "caminho": "mods/astrea-caminhos-ui-0.5.8-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-5b5bbc996ff1e75c35fc8a26.bin",
+   "sha256": "f3af3b429429c073fd6045a67df737be8e5f2480bc9bdbe6f7eaac931b694bc2",
+   "size": 337207,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "d3404bb7523dbb82b6b6eae8c75105825fe7363fa7b6e2979907f1592506ce24",
+    "size": 337239
+   }
+  },
+  {
+   "caminho": "mods/astrea-campo-ui-0.3.4-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-ac9c6e8693541ff7ad8b5f76.bin",
+   "sha256": "8ab3932fbda9354abdc1b817e96b94ee117efebef0afdeb4a4b3fca462690fee",
+   "size": 307829,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "d794095d83a6157f21ab5b159dbde0afbfe90191096f84ec9cd2445e6d47572e",
+    "size": 307861
+   }
+  },
+  {
+   "caminho": "mods/astrea-chat-ui-0.1.1-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-e60665df5384614503a576ed.bin",
+   "sha256": "083fa410c719d9443150957cdb094c759a8aa751ea74e14e2eb62140989d2bf7",
+   "size": 66929,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "1fc085fb63cfd44729256bf47bd68d84c418b75e2efd53dbd745f291f28601f0",
+    "size": 66961
+   }
+  },
+  {
+   "caminho": "mods/astrea-cofre-launcher-0.3.9.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-49f575ee0c1542ae45c26876.bin",
+   "sha256": "7b8ff9096055c11d766712a1ea0e6287018df834f82e4066816280ee36064244",
+   "size": 42466,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "f41f8be2a1597eff1ec92343277872a7feca00c9d8ec1c1483ec2f247ba1f68e",
+    "size": 42498
+   }
+  },
+  {
+   "caminho": "mods/astrea-conjuntos-0.1.2.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-97c3d0c1ca87d77af1a0b995.bin",
+   "sha256": "631490ff8c08083800cccfd3b3c565d0cea2f90ef97d86ccbf5848be2dc2ce30",
+   "size": 8544,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "4ef3b05b621747630da3bd66ad7025b666f99e669bf59ddba49d263119cca81f",
+    "size": 8576
+   }
+  },
+  {
+   "caminho": "mods/astrea-domador-0.2.8.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-386aeffd51f4948f9d8e708b.bin",
+   "sha256": "e439b52ae9b426c4e02fc2c67ddf269aa1c38bf2391e6bdf5d117b397c4bf49a",
+   "size": 202504,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "c657bc68a2d8d3fa9b2800f966711e7951a3395a7df7b5bf267459e3d08ae60c",
+    "size": 202536
+   }
+  },
+  {
+   "caminho": "mods/astrea-emotes-0.2.0-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-0e4bebbd2b01fc52a5ecba31.bin",
+   "sha256": "e8f48af478c3e8193a516955cf9731f43dc249dc3aa91e1898dc2498f6faf655",
+   "size": 69515,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "bfbdbd5724163d0e3d97b7326a177d514316297ae34ac7648bba2c6794dbb379",
+    "size": 69547
+   }
+  },
+  {
+   "caminho": "mods/astrea-equipamentos-0.9.50.2-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-72d1d3f1812fa504ac77ceae.bin",
+   "sha256": "6552ce77f6f57f1469e22db1bc7e2a82814e27bb67d458dcf2b0f28d404528ce",
+   "size": 3344046,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "484937d018e30339d051a856bd5a4cd800d53a79ae4afb213a4eec1899fc586c",
+    "size": 3344078
+   }
+  },
+  {
+   "caminho": "mods/astrea-ficha-ui-0.3.3-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-c1307d2c796caf1a29e14781.bin",
+   "sha256": "1f7b14e5289f4f723301009f9723696fcf58e9d7ee2253feddfeb115d98a3686",
+   "size": 98864,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "d286ee31d2ac46647b69132ddf8098a04feca9916022c8e5009227b59112be7c",
+    "size": 98896
+   }
+  },
+  {
+   "caminho": "mods/astrea-forja-ui-0.3.3-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-485952e5e64707bfc4cd71a3.bin",
+   "sha256": "1a569353b3f27c4641616777be1d661ff31d90ae6c0233186f10b60a93776489",
+   "size": 100842,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "587ad608e0d6497f6c64fa23e836215220539fa686cf76bc3125f9bd55dc822e",
+    "size": 100874
+   }
+  },
+  {
+   "caminho": "mods/astrea-fx-0.2.5.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-b68b01568be1a886da5246ce.bin",
+   "sha256": "a19ad6bfac40237ce06e2505850a0adda269b93ba991d509085231157d902739",
+   "size": 77704,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "e3cc0294f5f7a31225f7d5e1810758bc50c9d11682b3439d173ae4ef1dff41fb",
+    "size": 77736
+   }
+  },
+  {
+   "caminho": "mods/astrea-historia-0.3.2-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-2dbd61b510e44318a3db7ecd.bin",
+   "sha256": "bfb4e6e001a8fbae1e26ed71febe848757055939051f3258ac58586c590942b3",
+   "size": 216876,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "6ca3eac73389ea41bbf68ed64133a6cb7348a9e508ff1af73e9be0feac82ac94",
+    "size": 216908
+   }
+  },
+  {
+   "caminho": "mods/astrea-krampus-0.1.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-ca2f1f49b65f97dbdea7bbf6.bin",
+   "sha256": "400a57daf933001ba0544e98fa66e94097f60e601de79f68bfc358d431e4dbbb",
+   "size": 45251,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "88485dec599d6b5f1ee9b9ca477192e8183acb8fe1eb76faf3d7e67d6cde9b0d",
+    "size": 45283
+   }
+  },
+  {
+   "caminho": "mods/astrea-leve-2.10.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-924cdaccd40ec12fac9f7354.bin",
+   "sha256": "a7d667c5d401b61776db051652dae78cee61ab4265038f69b168ba46e3361eff",
+   "size": 126284,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "e63efd14a22a94f899b1c2e1cf175f304293f6138258588b8a755cbef1293ffe",
+    "size": 126316
+   }
+  },
+  {
+   "caminho": "mods/astrea-loja-0.3.23-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-e5748ca9d1fd979763a45a89.bin",
+   "sha256": "092c91a050135d9ca0810c321de145b45be82be59ae6cedfc616eaf4564fb281",
+   "size": 173972,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "65c367a1d10d0a162acf246bc882621031dc17cc66a876b4661c42f006be6c48",
+    "size": 174004
+   }
+  },
+  {
+   "caminho": "mods/astrea-mapa-ui-0.12.0-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-8737c3717ea15e70d1dc35c3.bin",
+   "sha256": "7571292dc83b47d8b4f9dc224142e5823944b2751a7835ffff251e0dfacf8e1d",
+   "size": 373011,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "73fff35350bb0dcf3dc7633e17f48d569eaaca966e59b4013bec496eb8458163",
+    "size": 373043
+   }
+  },
+  {
+   "caminho": "mods/astrea-menus-ui-0.2.88.6-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-c5a77748092e80fedfd2fe3f.bin",
+   "sha256": "dd7c738b2fcbf7b17c4328c4dcfc845a0283ba1e0cd627085d29bfa8da713bed",
+   "size": 1621485,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "9a55ee2df934d5b74b21b52c8d4d861b5ce25efdf55458474ef0d00a8db4fa97",
+    "size": 1621517
+   }
+  },
+  {
+   "caminho": "mods/astrea-missoes-ui-0.2.0-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-91138490884e96e165fb609d.bin",
+   "sha256": "45dd510daa9a9978e208da78af28de95922c6faeee8a0a065a6c7ac0b5f8f087",
+   "size": 83572,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "10768efc3b999bfc047385697fff7db830c232aacc1f382f2c1a8c463d6c1d60",
+    "size": 83604
+   }
+  },
+  {
+   "caminho": "mods/astrea-necromante-0.2.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-025e816e2df3c5f1b43a9aef.bin",
+   "sha256": "c3346670d57223866c7b3a6fbf5ae3ea0a17f2b67d44829cda9374618eeab8d0",
+   "size": 109800,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "a543da1f4738af0735a725bb767e956f713f4097f389df61a6cc8f8b9099f773",
+    "size": 109832
+   }
+  },
+  {
+   "caminho": "mods/astrea-pecas-0.5.5.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-3aafc0f8551b13ba4e569708.bin",
+   "sha256": "af8c4581daf932e8d38b8f9f0075a3e74923a0375e21a0f800b22f19fd735531",
+   "size": 30118,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "a0f911e5dfe9103873e5d13ad24f4e49c6aee5ed1760314724fb09cab59bae12",
+    "size": 30150
+   }
+  },
+  {
+   "caminho": "mods/astrea-pesca-revela-ui-0.2.1-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-5011e4d8a10cd4459221d41d.bin",
+   "sha256": "51244d4716e17181fd996b5c24860bd489f110f7fa81e09ead1103c2341b7d69",
+   "size": 65069,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "39347122f55d7f71d16f60c5e91455e1094332936b271d96036e3c3f20c4b71e",
+    "size": 65101
+   }
+  },
+  {
+   "caminho": "mods/astrea-pesca-tela-ui-0.2.2.2-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-96b9a09c3e27d0683058a1d8.bin",
+   "sha256": "a02e03b734554a4ed4581d684ea1cfda1846f6ca3f36d9679ae4fe62883abc53",
+   "size": 100142,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "68ef8a59c533827b38b8757cfc3f6309b2cbf32bf346caa24baa8f8ac38cb121",
+    "size": 100174
+   }
+  },
+  {
+   "caminho": "mods/astrea-pesca-ui-0.1.1-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-9eed9340e0f90895a8e622d9.bin",
+   "sha256": "e606a640482d3218f207cd3c8eb958e40926c3b9965675db8785e6659365d23e",
+   "size": 29111,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "94b7286a513d577794e220caf90ab5e5420ed1ced4ebaf131adec570e663880d",
+    "size": 29143
+   }
+  },
+  {
+   "caminho": "mods/astrea-portador-0.5.11.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-9997fa8f21cc95dcfd50ce40.bin",
+   "sha256": "9354e77bcffadfa082ddfe76f4f41d67120504f3e05b7771012456d754c01319",
+   "size": 237931,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "fd0accec56402ac92e177629f6ed5acfba16557b5ca7bca703d1d4548fe062bd",
+    "size": 237963
+   }
+  },
+  {
+   "caminho": "mods/astrea-portao-launcher-0.2.2.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-7f7701f6012a783b9392a8d1.bin",
+   "sha256": "ca1992398dde413e63f8f9caf1d7bd485560e14e23baf7dd72be10d217d5691f",
+   "size": 18867,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "b4fe0901883c0e4e5b5e346f988510ae37b3d6cb4521193989d22d7db875baaf",
+    "size": 18899
+   }
+  },
+  {
+   "caminho": "mods/astrea-postura-0.1.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-e3816be8d164a06f3b16253a.bin",
+   "sha256": "569a9a7f77a894496aa2cefebf3430d63e73497c4a307ec689d44a0b5925fa08",
+   "size": 10926,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "13e0f19aaf8eecd2aa0bf5a523e8806cbe9053d3ca10fe9239efb06e33c12e8f",
+    "size": 10958
+   }
+  },
+  {
+   "caminho": "mods/astrea-ronin-0.1.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-77f16fdccbdd3f30bab6156b.bin",
+   "sha256": "442bdf77dc6252c9bf7b518265234f0f4cd0603e44cbfc7d20334bb92e024a00",
+   "size": 160631,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "561438818806d157646c167f0478456d7dfb6e0ad83bf668ad043d4a0567a311",
+    "size": 160663
+   }
+  },
+  {
+   "caminho": "mods/astrea-saque-ui-0.2.2-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-82c333b65108801b01acddc5.bin",
+   "sha256": "1da3bd205749f67ffe84b34fae790fbb9437268ad8923138931f854f9c0d769f",
+   "size": 59555,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "77ca9d737b91a293c81b08f74b411bec2eb017fc0a76e6cc1072838438485b79",
+    "size": 59587
+   }
+  },
+  {
+   "caminho": "mods/astrea-semencanto-0.4.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-7706ce09146f4f411aa06c3c.bin",
+   "sha256": "4648f0de6501698a04a93783bf7295a65314fafaf81a77139759e09d045b4abb",
+   "size": 13766,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "f6ab44669778c4da9f02cdebebdca2ebd2d60c1ef9b789f8214b31b8d8c4f5d2",
+    "size": 13798
+   }
+  },
+  {
+   "caminho": "mods/astrea-tab-0.5.5.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-5aceaaea6fce64afbd86bedd.bin",
+   "sha256": "a4c324f3922bfa990634771764d7918cdf37a18df97097a1e32f9b2f489b3620",
+   "size": 74764,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "7bd87c9ce74887b129f92323c6ceeda47c07deb24e78b13390b7a4a9930fc345",
+    "size": 74796
+   }
+  },
+  {
+   "caminho": "mods/astrea-vara-0.1.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-9d72bd976b8f9bc2081440de.bin",
+   "sha256": "ed56135e37d9717198769b200ae7ebeffd4eca65283f0e557ba6037014217f6d",
+   "size": 6498,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "ed6881fd2faae202eb6002ff4264b5054f77dc6104fdcf7e0d0c705783b1a78a",
+    "size": 6530
+   }
+  },
+  {
+   "caminho": "mods/astrea-vida-ui-0.5.5.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-5fcfdb846be0d73c94e1c51c.bin",
+   "sha256": "e0062565d5fe9afccab885aed0bfae8fbd9c5949cbbc12845782e6fc5e343a7e",
+   "size": 97860,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "7dfd3710877091a172beb7af24fa2cabeb25c483f2fa8b2c7ae0dca0d586c954",
+    "size": 97892
+   }
+  },
+  {
+   "caminho": "mods/astrea-vivo-ui-0.4.1-selo.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-9e771d526d85f89e5e4d48fe.bin",
+   "sha256": "077f89bd8436669a57661dceeb93feb9f871ff950a755bb5e48b5bac2c33c904",
+   "size": 156901,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "f3cc495cb3a5348d8aa078140d38e4fb6e28bb9f4e86fb49a420a4ee7b8dfc55",
+    "size": 156933
+   }
+  },
+  {
+   "caminho": "mods/azurelibarmor-fabric-1.21.1-3.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/pduQXSbl/versions/ECrTfeJS/azurelibarmor-fabric-1.21.1-3.1.3.jar",
+   "sha256": "dc402d74bcea0523df6379e45dd39e0eced8550dc582fc6d005990effc28675d",
+   "size": 583035,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/balm-fabric-1.21.1-21.0.66.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/EghJxg4h/balm-fabric-1.21.1-21.0.66.jar",
+   "sha256": "fda64674da8959d8d3f0c4b5bc1e9543e867b16e9f078bffa704f95cd584a855",
+   "size": 805265,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/bards_rpg-fabric-1.1.0-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/kL7Bjgmw/versions/sPGvU4SA/bards_rpg-fabric-1.1.0-1.21.1.jar",
+   "sha256": "61b5e33ca00b15c9482a29fddcd7ea009c356ab9d1e33977e87a1b18ce4ccb83",
+   "size": 14127916,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/berserker_rpg-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/8hqOZzxM/versions/pjAHmQF7/berserker_rpg-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "89f4ce89a9fb4f76c5b83162fb68b6d4cb9bde1c22ad473383cea14229a0f175",
+   "size": 627847,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/JJQpBecL/bettercombat-fabric-2.4.0%2B1.21.1.jar",
+   "sha256": "2ecd3284a4443300873bb7a7aba4643aacf91acd778b377faeffa44afe049b9b",
+   "size": 930023,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/bluemap-5.7-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/Dr2hvJBc/bluemap-5.7-fabric.jar",
+   "sha256": "67e7bd3037507c04ecfab8543222ad87552a81db85940c3c9935b2c517422fc4",
+   "size": 5517229,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cloth-config-15.0.140-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar",
+   "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+   "size": 1157166,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cobblemon-journey-mounts-1.7.2.jar",
+   "url": "https://cdn.modrinth.com/data/Vn5WCYr6/versions/RKZyNI1R/cobblemon-journey-mounts-1.7.2.jar",
+   "sha256": "8a1f4a53c82eed2cd91803cc32dc30fa34a2920d11d96af0c92864dea4c5deb8",
+   "size": 7368421,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cobblemon-raiddens-addon-1.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/s9ghSJVU/versions/gieDOfrO/cobblemon-raiddens-addon-1.1.2.jar",
+   "sha256": "54e931d8be797fd3c0192054fbdff7b11b1ec32dc8177e0b779f700b3dca4bbd",
+   "size": 52167,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cobblemon_quests-[1.21.1]-fabric-1.2.0.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-97cc728712c89f088c0e8812.bin",
+   "sha256": "043e5aca225ae7be9b32d76c9d26f68f7404015276d357e8f324d04a99535c8d",
+   "size": 61127,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "04cbe1f082519e632ecf6577eadbce159be014b7582bc7b65701d1f17f8935d2",
+    "size": 61159
+   }
+  },
+  {
+   "caminho": "mods/cobblemonintegrations-fabric-1.21.1-1.1.8.jar",
+   "url": "https://cdn.modrinth.com/data/NPCfuUI4/versions/gy1AJCQB/cobblemonintegrations-fabric-1.21.1-1.1.8.jar",
+   "sha256": "c11481b0d77f3fbe7d8b16fe94a9448ae1608c07fc5800ae2bcc1f5cd000f088",
+   "size": 385418,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cobblemonraiddens-fabric-0.11.7+1.21.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-c1e1fc1add348c367a42a422.bin",
+   "sha256": "70a2e25ec3297001dd37b7627b027c6261fbb7cf34549f9de7862a74bc73d79b",
+   "size": 2653799,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "a3fbaca3d4aac10c080ef4a64b5dab84731fcb408348ccb7f87feb3dbb48218b",
+    "size": 2653831
+   }
+  },
+  {
+   "caminho": "mods/cobblenav-fabric-2.4.1.jar",
+   "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/BV5KiAcY/cobblenav-fabric-2.4.1.jar",
+   "sha256": "87e9f67ca3c98e44edf6f7b63d092a559adf3de4737af62d66d4eee2bbba837c",
+   "size": 1142193,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/cobeffectiveness-fabric-0.3.jar",
+   "url": "https://cdn.modrinth.com/data/mCT9ubLg/versions/F4L9ZN4n/cobeffectiveness-fabric-0.3.jar",
+   "sha256": "229628172c239f3e7c13612db709e46b23528c5c6881162ccb1c214bfaf4dc22",
+   "size": 94372,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/combat_roll-fabric-2.0.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/wGKYL7st/versions/UkTSsgGt/combat_roll-fabric-2.0.6%2B1.21.1.jar",
+   "sha256": "ab0d0a8ca8bbd5366b8c04496f8f25d7520b7c79745a3f98bb3f1ec42c906774",
+   "size": 192085,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/critical_strike-fabric-1.0.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/ilvNBzFn/versions/8Ci3W6fL/critical_strike-fabric-1.0.4%2B1.21.1.jar",
+   "sha256": "daaadf98c856fd18d66a2e366efea5f9a5adbe3201544b0085beb3da6f107e58",
+   "size": 157796,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/customchestmenus-fabric-1.21.1-2.3.0.jar",
+   "url": "https://cdn.modrinth.com/data/1rhw3Wyu/versions/Pams08tN/customchestmenus-fabric-1.21.1-2.3.0.jar",
+   "sha256": "d28000bd0eb939e2cf18c44a96ba47ec8a0ba2f8bc553751c31ebccd0bde2365",
+   "size": 172034,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/defaultoptions-fabric-1.21.1-21.1.8.jar",
+   "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/54JaBQkk/defaultoptions-fabric-1.21.1-21.1.8.jar",
+   "sha256": "4241d1a9f95d656b018a42ab4d51fe5893de5891b36fcc0d74b8c27eae07de14",
+   "size": 107949,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/dochi_cobblemon_editor-0.1.6-fabric-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/9Qlu75X0/versions/w0ofeiV2/dochi_cobblemon_editor-0.1.6-fabric-1.21.1.jar",
+   "sha256": "ec4980ac1b9520a7daebf31de967df32689904bb56a8ab85cc28abcd772a4b1f",
+   "size": 2535448,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/dochi_rpg_maker-0.2.0-fabric-1.21.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-a885fd34ad1620a7de88f927.bin",
+   "sha256": "0409ea6420010a8326e3f74b734b5b0db446f8a1c9fdc183ebc6905b47a4f6c4",
+   "size": 6125609,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "90aab32e7407f2b6092e24c47ed8406c0728bebb6ae1d9d78ec5161e360092e2",
+    "size": 6125641
+   }
+  },
+  {
+   "caminho": "mods/dummmmmmy-1.21-2.1.2-fabric.jar",
+   "sha256": "44e85245c5580b306eadba582a91d3501eb4b3dc64d8e9402d55bb4f9768b650",
+   "url": "https://cdn.modrinth.com/data/Adega8YN/versions/xcE78LTW/dummmmmmy-1.21-2.1.2-fabric.jar",
+   "size": 217148,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
+   "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
+   "size": 217532,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/eldoria-minigames-0.13.1.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-25ac2308bc24791ab7a54648.bin",
+   "sha256": "2199159c7801ff2e5f4d63dd63d74c913213e2a610ac4e5cdfee767f6b24066f",
+   "size": 329975,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "d8deb31d11be88bcf2b878932922268af053e9b336decbd66d6cbf365a6a3905",
+    "size": 330007
+   }
+  },
+  {
+   "caminho": "mods/elemental_wizards_rpg-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PeZ4h4i0/versions/oe2HOmzq/elemental_wizards_rpg-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "107269def37886487c353892fd264146950b9c39f4ee02ec05bd38f5331927eb",
+   "size": 1424149,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-1e6dcc6d9403d9e7d46dea86.bin",
+   "sha256": "633a77711f650dbf0bd071a43c086b7946d6e117b28ac1a414d038ea7b339f7c",
+   "size": 863362,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "87084699a0304e30c76c2cd6dd4aff5404b8ddf37441e742dc4187b9d44047ec",
+    "size": 863394
+   }
+  },
+  {
+   "caminho": "mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
+   "sha256": "9b06f16803071299d1aa2ade4d5539749fdfaddba28b6b9350dac9876eead1a5",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/yllJFBpU/entityculling-fabric-1.11.3-mc1.21.1.jar",
+   "size": 1519243,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/fabric-api-0.116.15+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Nlt8gI9z/fabric-api-0.116.15%2B1.21.1.jar",
+   "sha256": "a61a10f730ab8aa45ff42486ee65699e6e51c28a0c168deb161e7d4029473aa3",
+   "size": 2452718,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/fabric-language-kotlin-1.13.10+kotlin.2.3.20.jar",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/21TRTKmh/fabric-language-kotlin-1.13.10%2Bkotlin.2.3.20.jar",
+   "sha256": "f288f0273fa9d592b07869fa2bbd7bdca274998a38b87eb8485c109420921e2a",
+   "size": 7796348,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/ferritecore-7.0.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+   "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+   "size": 123450,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/fightorflight-fabric-0.11.0.jar",
+   "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/CHXL2ka3/fightorflight-fabric-0.11.0.jar",
+   "sha256": "fa63e4f7427cb8ef38ada6472f6145c1b7e0f6035fe543a5ae7963e1ff6eb190",
+   "size": 1446545,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/forcemaster_rpg-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/K3yHebFL/versions/60qSBk5A/forcemaster_rpg-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "64e891c7ad360a989fb0c8078450e5b327e96a8dd5fc114ee1c7026a146e68c6",
+   "size": 696365,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/ftb-library-fabric-2101.1.35.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-28e762254fb6573367f079a9.bin",
+   "sha256": "73d0e241ac9465d9d1a1edc4c1691a9664d2f0890316df1ae6d4c9128c98c99b",
+   "size": 1434871,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "2ce2068e30f547adcb05020b3e0f99cde2f034c0cfb2643c2dc5e7ef0357a306",
+    "size": 1434903
+   }
+  },
+  {
+   "caminho": "mods/ftb-quests-fabric-2101.1.34.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-4885dfd2c20ee61dfe91916b.bin",
+   "sha256": "146f0ba80397c02aeb9c3c3ef3075823b06d71bdd95d1876ea61dc3af08488b8",
+   "size": 1606449,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "e70753dbfc2644406600dce375223a0336a9d0cdbc1886488dec89687dc54fb8",
+    "size": 1606481
+   }
+  },
+  {
+   "caminho": "mods/ftb-teams-fabric-2101.1.11.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-daf4ce0ab3403000a83c45e9.bin",
+   "sha256": "39e34b438e0232a614a8cf1269fcff2705b85fde8b930a03d558bc66a03c7cf6",
+   "size": 303801,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "c219248f156b270d892956469f12c38b30bb9293ade0c523c1e254517f23c800",
+    "size": 303833
+   }
+  },
+  {
+   "caminho": "mods/ftb-xmod-compat-fabric-21.1.11.jar",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/mods/m-0b0bdb7b75d446c70c1ee252.bin",
+   "sha256": "ccf0139989b2c7a8ebfd5418476684f7b16116edf05f1c9136f52044a69d2684",
+   "size": 116906,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "3317a2a8017fe467011a0c786f22d9d52fb77ede668c99feed5eb54f73e656f2",
+    "size": 116938
+   }
+  },
+  {
+   "caminho": "mods/geckolib-fabric-1.21.1-4.9.2.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/dnJdtm0u/geckolib-fabric-1.21.1-4.9.2.jar",
+   "sha256": "eac4cf55e1cb99b22cb91ea87c774d2a670c1711a80f4aff50e6ad56b6c58e7e",
+   "size": 660416,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/immersive_melodies-fabric-0.7.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/fy05lrwD/immersive_melodies-fabric-0.7.1%2B1.21.1.jar",
+   "sha256": "2b91795a12e8b7a84888d09449859c9fa93ad00a343204c4dd39d573ca055a92",
+   "size": 5545113,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+   "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+   "size": 2791343,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/jei-1.21.1-fabric-19.44.0.401.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/HWSzfi9w/jei-1.21.1-fabric-19.44.0.401.jar",
+   "sha256": "6ffabc95a6fe1cce1e3214f367e4ca6d5492977d877a59762bbdce8cc716eb05",
+   "size": 1728953,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/jewelry-fabric-2.4.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/sNJAIjUm/versions/XXizhMNZ/jewelry-fabric-2.4.0%2B1.21.1.jar",
+   "sha256": "d0b512384dcc4206b4ba23c0c231cff8d79b11227b421e416dc75ec5f0255994",
+   "size": 511636,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+   "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/PSscYPRs/libIPN-fabric-1.21.1-6.6.3.jar",
+   "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e",
+   "size": 636114,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/libz-1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/yUBXc3AH/versions/tvtFvW21/libz-1.1.0.jar",
+   "sha256": "2dd8b63f81c61df728aa2a534829df89c62d2fb4ed5a28689949c4694ec0e2c7",
+   "size": 105863,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/litematica-fabric-1.21-0.19.61.jar",
+   "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/o7i8oi1Z/litematica-fabric-1.21-0.19.61.jar",
+   "sha256": "81b66009d4e0868e9e3e2e1593e0942ba0c651ddd8300586ae1ffbd227b6ba24",
+   "size": 1642590,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+   "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+   "size": 797454,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/lne_archers-fabric-1.2.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Zl6rTul9/versions/NG8jDhT6/lne_archers-fabric-1.2.0%2B1.21.1.jar",
+   "sha256": "51c78cfe059e334d4c1033939ac143ac0d52f06efdd1bfe70f2b37bfb547d940",
+   "size": 1021006,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/lootr-fabric-1.21.1-1.11.38.123.jar",
+   "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/VYbLUFAk/lootr-fabric-1.21.1-1.11.38.123.jar",
+   "sha256": "721a2386c8d6ed2090674be890f866b807ef504cda527fb78bbfc7a4a4d8053d",
+   "size": 1036331,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/lootrmon-fabric-1.21.1-0.0.0.3 (1).jar",
+   "url": "https://cdn.modrinth.com/data/ywwXJDli/versions/nquNxBhW/lootrmon-fabric-1.21.1-0.0.0.3.jar",
+   "sha256": "b00c1164518dc57759dab617dde8ac3a1ed8c88fe7c1ba3fc0a3729091c21fe5",
+   "size": 107470,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/malilib-fabric-1.21-0.21.10.jar",
+   "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/C99LEy6r/malilib-fabric-1.21-0.21.10.jar",
+   "sha256": "fed24701279ed7d55ea9e1bce9d4528e3f679ef9883c1ab7fb7a8c6a3fcd2915",
+   "size": 1411200,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/mega_showdown-fabric-1.2.0+1.8.1+1.21.1-release.jar",
+   "url": "https://cdn.modrinth.com/data/SszvX85I/versions/TKdAixuR/mega_showdown-fabric-1.2.0%2B1.8.1%2B1.21.1-release.jar",
+   "sha256": "d724243bdfdd12c266ddf5f5fa0df36c68a759258f015469ed1c405f3ba261a7",
+   "size": 20152218,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/missingmons-cobblemon-3.6.1.jar",
+   "url": "https://cdn.modrinth.com/data/jbbBrQVa/versions/8MaQRS0b/missingmons-cobblemon-3.6.1.jar",
+   "sha256": "64e48f79171e4736f910a98d3d9f1f5db2ef2c6181531e111d6fa007f537ec34",
+   "size": 3540078,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+   "size": 471258,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/moonlight-1.21.1-3.8.3-fabric.jar",
+   "sha256": "372886214cd261f6542f7c81bb4f6fba4c8139b8a9db68ee5885f7fc352135b2",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/uANIaPO7/moonlight-1.21.1-3.8.3-fabric.jar",
+   "size": 2353010,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/more_relics-fabric-1.3.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/IZ3b4kEa/versions/eCLsJDp7/more_relics-fabric-1.3.0%2B1.21.1.jar",
+   "sha256": "b8e00d1a50513e5bfb18f9b453a675f40b4c5992b968ef64deedd9473a552cee",
+   "size": 561996,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/more_rpg_library-fabric-2.7.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Wkc3lwHo/versions/2b7Juuc5/more_rpg_library-fabric-2.7.1%2B1.21.1.jar",
+   "sha256": "efbfe82997005272b81a83bf808a1ac4bda9a99907501f2bab2842e2df678787",
+   "size": 2000888,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/moreculling-fabric-1.21.1-1.0.10.jar",
+   "sha256": "5f67531f1dc2259ac5f4dc49997d0e3623e8b3b8330f52eac4a6cc99949f9a9b",
+   "url": "https://cdn.modrinth.com/data/51shyZVL/versions/wUYbHzXF/moreculling-fabric-1.21.1-1.0.10.jar",
+   "size": 332266,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/open-parties-and-claims-fabric-1.21.1-0.29.3.jar",
+   "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/rUrxgVyp/open-parties-and-claims-fabric-1.21.1-0.29.3.jar",
+   "sha256": "ce16639b15773588a26a4cd78aca89c4a3eac24fe6faa87c3a52c5d6f226ce4b",
+   "size": 1758901,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/owo-lib-0.12.15.4+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
+   "sha256": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
+   "size": 1183559,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/paladins-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/7HrAIP5B/paladins-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "d2f6bf044299f4f9132d090010c1f4fbf9aabf33c9e1f96518eae66f8f87cc77",
+   "size": 3139169,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/phases-discord-rich-presence-2.8.1-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/25psa7hI/versions/CoNiq2VM/phases-discord-rich-presence-2.8.1-1.21.1.jar",
+   "sha256": "45e9de2024c08218d63c767ad982f81b052529815e2e845bae589f2a76323ef9",
+   "size": 190582,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/player-animation-lib-fabric-2.0.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/CkedfDp3/player-animation-lib-fabric-2.0.4%2B1.21.1.jar",
+   "sha256": "86ef8a23a5bc8f86d67ed37f3a93380d3946bad64123b22862ed057e7b624efd",
+   "size": 204541,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/puffish_skills-0.18.3-1.21-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/hz4AXzIa/puffish_skills-0.18.3-1.21-fabric.jar",
+   "sha256": "7552a03a408a31db51b297a29599605c38c19080ef7f2cc4bc2fb8a11ea7abdc",
+   "size": 613841,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/ranged_weapon_api-fabric-2.3.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/JUmL4dj7/ranged_weapon_api-fabric-2.3.4%2B1.21.1.jar",
+   "sha256": "253ba0299f637695397794e1ce99a22f983bc083a572062b875c8b499c57bc79",
+   "size": 143230,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/relics-fabric-1.4.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/BDQucwF0/versions/N9LYLPCa/relics-fabric-1.4.0%2B1.21.1.jar",
+   "sha256": "1b0483917d496a7ef8e7c6385312d26ac55a5ee446b56a913f0b76717972d2e6",
+   "size": 2190674,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/rogues-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/7LjTUdiZ/rogues-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "34f73e980188f4312e782c7817215bd09a5f85822c6a1ce0d50fd2bb69e16441",
+   "size": 1772505,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/runes-fabric-1.3.2+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/MUfjgRc2/runes-fabric-1.3.2%2B1.21.1.jar",
+   "sha256": "083a82bd7de2c208a294decf49a93162a489e48ff2457563f18c86533b39b131",
+   "size": 326613,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/NSrItCES/shulkerboxtooltip-fabric-5.1.9%2B1.21.1.jar",
+   "sha256": "5f9235d61d8c6e226e7caf21c2ca1b900964a7c79f713d153fb1f5e76c9051c4",
+   "size": 379091,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/skill_tree-fabric-1.6.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/PjDhruSC/versions/YEQ7tOIL/skill_tree-fabric-1.6.0%2B1.21.1.jar",
+   "sha256": "d7a2053e892aee5a27a7b16cfb19c1d24320f608a461b0ffe7ebd94d47781be7",
+   "size": 2989713,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/sodium-fabric-0.8.13-beta.2+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/QV48eyCs/sodium-fabric-0.8.13-beta.2%2Bmc1.21.1.jar",
+   "sha256": "90261fcdab301314acc94c24bba483c2db1b5d94f645d92c69b9585e3422a176",
+   "size": 1574596,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/spell_engine-fabric-1.10.2+1.21.1 (1).jar",
+   "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/18UIA6JI/spell_engine-fabric-1.10.2%2B1.21.1.jar",
+   "sha256": "86704860bcad0c0556cecd95a0132b50cd61154633b04aeae94245c76cd0be36",
+   "size": 4640212,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/spell_power-fabric-1.6.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/IyVyrKj8/spell_power-fabric-1.6.0%2B1.21.1.jar",
+   "sha256": "a309a4fb25b0ebdca071f1691b038165fb7d22adf6914b6456990dc47b11eb47",
+   "size": 226992,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/structure_pool_api-fabric-1.2.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Y6aBoKEl/structure_pool_api-fabric-1.2.1%2B1.21.1.jar",
+   "sha256": "54c1aa9b903f5dfdccfb80e6f2c88cb98147f45650b66e3a8a9d04a5f23e46b3",
+   "size": 140933,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/tiered-1.3.7.jar",
+   "url": "https://cdn.modrinth.com/data/z6sMEexp/versions/4wft2iIh/tiered-1.3.7.jar",
+   "sha256": "139337e8051a185f1670b83db5495ef5a8bf21f5eadfed13cfdaf3d6b4437217",
+   "size": 303810,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/trinkets-3.10.0.jar",
+   "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
+   "sha256": "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f",
+   "size": 272944,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+   "sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36",
+   "size": 5369475,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/witcher-class-mod-fabric-3.1.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/4eW1c7Gj/versions/O31KgVJs/witcher-class-mod-fabric-3.1.0%2B1.21.1.jar",
+   "sha256": "798af5b974a6da61d3171ebf6a498117cec201ec7a4d2aca9b47f8915836f0c9",
+   "size": 1662994,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/wizards-fabric-3.1.0.111+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/8ONvdVJ2/wizards-fabric-3.1.0.111%2B1.21.1.jar",
+   "sha256": "ec62d1327e8353d68654f837132c0aa43818b50e3924ee8197cc3a8262520c33",
+   "size": 4538558,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "mods/wraith-waystones-3.3.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/sTZr7NVo/versions/LUSqgrjd/wraith-waystones-3.3.4%2Bmc1.21.1.jar",
+   "sha256": "8bd5c0a7208d9ed7ea7b0bb973a55b96fae6f91f61bb7d09b6b06c4101aa7bc9",
+   "size": 445684,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "resourcepacks/CCC_2.1.zip",
+   "url": "https://cdn.modrinth.com/data/qoL4kNxC/versions/Jod7hsOZ/CCC_2.1.zip",
+   "sha256": "ce3d789b6f5a7a29018ba4c26cc384e51214bcbf891014b3f43218b33cba0174",
+   "size": 18743271,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "resourcepacks/Cobblemon Sandshrew Safety Patch.zip",
+   "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/d4/d40b277b2eacb0d75ab062b7.bin",
+   "cifrado": {
+    "sha256": "af58dfee7787052d9820f6c530c70569d9e061373c74b2878f43c4efb9a0cfde",
+    "size": 874
+   },
+   "sha256": "e2c17dda7fe3a13a3cb236d654d6998a425a8e1e6ba8bee6e17c19f13dbd71f0",
+   "size": 842,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "resourcepacks/ASTREA COBBLEMON.zip",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/resourcepack/p-01223b69cda7dc61cc40cd7e.bin",
+   "sha256": "e09b1215eb3a214510029263307ecd530068736869ec290553e75c365699e983",
+   "size": 242,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "77c4966a121d27d6ebb172f9d869aebebed438938f0702d4cb8a22bc09d3e691",
+    "size": 274
+   }
+  },
+  {
+   "caminho": "resourcepacks/Maxi's-JM+CM_Pixel-U11.zip",
+   "url": "https://cdn.modrinth.com/data/ENCwFpBk/versions/XeZeOIZW/Maxi%27s-JM%2BCM_Pixel-U11.zip",
+   "sha256": "69b895090273093492ea7eded6d7dfb0ff5a8460ec4bc50d369f300aabad299d",
+   "size": 2784083,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "shaderpacks/Fantasy Shaders Reimagined v1.1.zip",
+   "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/f5/f5e93a4f09f1993b04702f74.bin",
+   "cifrado": {
+    "sha256": "f123d3d650f944160031337f888aa90811136eb57ac8a2e80ff497341c2b4dc6",
+    "size": 492957
+   },
+   "sha256": "8b6472cc09dcb7822d2c6b8c7ebca5048748e1f51122511f86959088de88c671",
+   "size": 492925,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "config/phases-discord-rich-presence.json",
+   "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/f7/f7148f29efed589a0382e783.bin",
+   "cifrado": {
+    "sha256": "20204897900a97510c9c3db45b7213f58a0d32270b5c15a74019dae80caf8ad6",
+    "size": 1135
+   },
+   "sha256": "af74578c3df6f9a4329db7a02f2299bf54b7863f116e33cf00482fbf599cfc56",
+   "size": 1103,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "config/defaultoptions/keybindings.txt",
+   "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/b0/b03cb1c3073685778f6fc12f.bin",
+   "cifrado": {
+    "sha256": "0712e29670afb829c10c0c6a05442120f146827e30241df5a920f822492791aa",
+    "size": 9149
+   },
+   "sha256": "e500ed149a5c34c13722f288654b4f0f8e7af941dcdd1ba372edf150e69c20a3",
+   "size": 9117,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "config/astrea/servidor.txt",
+   "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/a1/a1939786a99fda43d57869e2.bin",
+   "cifrado": {
+    "sha256": "128ddd375f712dbac9825f8b401cacbe0c438665d60a18ef0c85bf73ebe800cc",
+    "size": 51
+   },
+   "sha256": "29bdbd6ac8eb5659c056d9408c531554a9c0b473bb1df01304341c972add8d95",
+   "size": 19,
+   "modo": "sempre"
+  },
+  {
+   "caminho": "astrea_skins.dat",
+   "url": "https://github.com/eldoria-cobblemon/eldoria-launcher/releases/download/resourcepack/c-c92b3d1bc5e093670e6c381b.bin",
+   "sha256": "19b43fd8a3da2fbc9ccaf6d1249b5a551a37c62ff88b9dbf7467414d7f162efc",
+   "size": 456629730,
+   "modo": "sempre",
+   "cifrado": {
+    "sha256": "aaf032abe8de6879adb2766a7a5ffdae56414a08ef35819a90110bbc66fc485e",
+    "size": 456629762
+   },
+   "pedacos": {
+    "iv": "4f22faeed4dbdfe2764cd6ba",
+    "lista": "2643794:6OiZ+tx6ttHXYQ/Ym8z5DEoRiAUYENWokkyOwzWWc+g=,976254:WF/KLmpT8F6dmeQy4JJAKYQySiz109cT3tK8edT1CXg=,1328296:JVcJKd5RyNXTdZfFJuDiCSNqoObFngi7h1eMQs21aIA=,349140:fgc2CxysNCfh3PgWBYnW4gfjXAANMPeDQmp9B+GxrOM=,730517:+4HQ7obU6Nn97sjQwpQERmSGV93y7dZW5jyw74qBP3A=,263465:fuA5x8IMAh62rDqUBTg1ej23MrW515CjCJx//duPLSU=,768397:/MHm5ZCT9w8cf/Wv8cdzvC99wze6C//D6YzJh9WFVPA=,929376:OIAM+zXaUNAJYI7mb3p0ABwp9eyMr+AHdloQEQodxwI=,1414820:Dz1yh4+CAgnwghwx3sOvI0xuWVumlh9rdfpaS5wFgrc=,262866:h+wk0TE2CeVuzfra5ZrHhjn0YfrJvatH4QxTOAtuySw=,268648:tDW3m1b0Qv72RYm4HaRPj8wxEKX60AKx/Pxs9Y4symk=,580477:Tx00092GpPZQPS1wVBEQPQaK8MyymWq9X8U1qHOOGBc=,424452:O7YU054tOZCSx2jxcAd43/F6Vr2GGPpRlIOXfLCVjLU=,445636:DEnh6PJc0J2kb1Pjj/TLnPjLl0nkKl8Wj3QVIs2OQsU=,1910911:cgAYILDRErPpXo0rfb6W3+x8deDNZW50nZGMDwPW5tg=,325752:46LqChTOH1dAwAOrc5O/XFF4LcuPIbq4JjJ4QLmFRpk=,314814:IzLVCJHqpok2KbzX+spRda547kznBcu+6wFGjS9TT5E=,422343:wvoGh4ht0cSgVDBtwU6H88RhvjggHwj2ZAMlGaK67Ys=,363388:rnSczfzmBMLdqKtfc17oDjh95BJ5EwtruP3chBpGwaE=,1837133:BYwPb38OVaiSnHgoHUmym93LbVv3iL1lfNf1HjPRm5c=,296521:PqSPTt046V7x4lcwWvDotSV1Hhq3YAjuzY3g7WbBRS4=,1350445:RI3/0ENHs1K6MwmbUoS+lIYG91s+po74TnxmadArwO0=,1474904:A39+pl3igZ554uDLZLLbuOojKBqR/zqUKFA/+D3h0xg=,1250128:wkcHQP1mK3VXcSNgep7YE8l2hoQu/vExlo46qakhkxE=,413513:+tn0bbU6ihOMz0aZQaA2uznv5jX4A7dFgg8ogO2+1YM=,3830193:JxeNBzXebv7gGsjX6manvUhxCJjDwhEXULgvb5rjCKQ=,411072:6Xfgm5ydFlCUYiTjLUvLELuTfL3ezLj42ErrzliGHjY=,406186:tv6CaFTjmp3Ztv1bv2FfTX9TV5a+zfcZxaD0MjxkOJ0=,544490:mo2UoEJBVhisz7dlreuzmO5OicYLD1AI4cHkl2aGc2s=,304352:ij9G+B6T8QVvj7jLGVzBD3zRd9gYUZRjIonr3VsETJY=,435586:kcq0dVy6TXpiHNONb6Upw2PRCnZC+INp0oD6p+Cf7+Y=,670232:VgqEoSUrQZK8R8uVlOKh4jbFvk0b1l2mbYjlsDT7PS0=,912031:E/+8a28tAwy2fkmwRNYU63W7pegycxOt5cqG3bje0Dg=,337842:e7opvV5PsiGbFTTQZeF5CoB1Dm+0d29xB3FnrDa2ZHI=,445997:OpS297+M6qLJkCsM5LwFsv7c7j7hc3HxEpVzOySOEiY=,308667:A1Yf5LUCZ5OMCDTmrl9Mhb2yb+f7JdR4aRwXH5CR6xo=,548819:1nSvdK2gRQgywwwJ58IKmiRwPn8DIS2eljwVpVGPoTs=,341503:LuOO4QOU8r2qE4mTDwdErxENx1jDuonpcn6tED+Lbdc=,371192:B+cXaF8t+4awsSz44qrzgVMVYv41yFw/7xSjudq5N5E=,483891:SwaC4RAgKDJfbXSvU7LDojl520rRiTg6xb3rL1baLco=,983785:mv+2b8DK57lTZ+s5LeAyG3RD2xq51WVhTJ/fVXfRCkE=,283108:F6XPMor90Fs3VEs6J2q35jltoPqIl3NIFCtNIxZDHYY=,392565:qTEElwIHHehpfL8XhR6qTh5u1VhtACylz9uR/eHwC+U=,500852:nw4DJXq7V4ZyeVe6V8RCuEOVO+ARDtpC7jxzNFbA1i0=,325966:p0s2Dd3KwkcMVW/9x8GOrEoVTvGxCCKTq1ChEJt/pcM=,513732:WXi95i0+GAQfU2I3A38HIBI23Vf7l1Ur2wDgW5QqQxY=,270333:pHcbB7jMaaOY1YIZgAZRuzrul7uIz3UU8ZLeR3UUOdI=,262919:m40QDBX++3dn6+ZzjdwwMBIJi+GYUoYfyGtw/YfbiPA=,384095:2LqdrrnyeljzwQI5W8pdDC+Q6afqZHPjWd3/osR3Gig=,309094:pwoHD02gGVZhwmPZQzXaCCA6hdnKXSv/4/q4xp0dAME=,324004:hkxNRQdIxe2o6sirG1eFAiHrnq0s931PjxQBvdoos4w=,265363:x4Mi2FT4+vQcpu7viV4SNujkR+dUwRg1T/TsdHg6K0E=,295491:WIMO1H5b/iTBuZTXGziSq8wNHDnjGd42UWndpG0J04I=,3504057:pSDApbQPcJ5XEJtvL2UTn7CAUicyG2RjtYasYsbXRMY=,592809:6pTY5YH+TkCdyZ7Q8kwxeAg/svm6B2h3i0MeAFJDqqY=,1202229:isrNwUpxGsGF2DxkIXA2X7zn1BXFylJiHVKrvakU28A=,290849:kuvQgo9Kjfluz6AiVx5dSWGDRxM6huO8+hqjkc9AE5E=,352468:HI8IUu2+8F4RxfsFKxuCSQ759tfZuSNt/1YcUA7g9HA=,566010:sCzimbjOMpvmXpsROkILY9KqNe0o/OvMRBVxNi9dnJQ=,1860505:GWwrGBsKLcJsfErWqCOJ1mYUiKaOcWQAIGQjUv7Qhqg=,839017:hgu2aBHpossMyAWUTeXNtltRlgUZfdVy5D/NVTh7bB4=,541235:DGXEUAf6YclWZjbmEZlNfyfbyImz7PvTQr+MjDyNwhk=,277440:EOLuD5NoR8IQB+ydcIB7UGsErQwyv/YavGUbFwCTGCQ=,1696704:GZfUWEsfMLFjTsvjeEZNIIIH/qPqWB6VSNxrKSSIqHI=,1157111:fY8jgn9YsfPzSD4b87Jae0fqNt79lLjbypbVM/dx6OA=,428252:AjUfBihUX0n9g7L++M6yxKNd/d88Xq7wyZi3wyz8F+4=,275295:dWGU0wmM4g6OzNTK6SFlEFmFc0fIcsEtxdAD+5QK9qE=,352788:S9GoN4LkW30iyVpfzRINBxjB6Py8bWRcHlPZipzcqe0=,1053162:7x1azNAbvD5GJ8VBinGlrIrI17px0CchEanXgZkZfJk=,265773:qvxiq3Wy+WsLw0PkF6KPmd5K3INKCe/kQa+b/nU7+ek=,3192912:bV9F0ZGh+xJE/AOPQfMgb1fAYaqrOaZNFBAMcjmat5A=,2313786:qmotbtSs5oVBfWUwk+Awi+ebz2gpqP+xVO7f7yocioU=,438196:hCwe5DBclDiCd0Y4U3cjpN0mIyiGjSHr67W/NlxNuLA=,1227232:pX6SFmGo99ejrtoN3Bpz1ud/klJni9iQ/VJNCv7HeCQ=,451401:np4feINL4SK2iv9y5goR30oU7yfIY3qJxfACPdLa3Ks=,2273286:rWFqyQ7gWGESrazmbG63Uok030BDX3tG+YKGEcKvl/0=,1334996:V1q70qJ8qTuGY+3vI92Ah/clMPN5Dq50tginu26rDkc=,591490:+Evst49yXOtpGmP3XiZ8Zqqu+N7hCeSdRU0kew5LHmU=,2591898:DhawP3KmVjKRDcA5gaJgWN7sh/abN9ovzrsuIcB1HdI=,4592632:sZad4NFXhUEqVJNSMBiFzu4SiSRQLaxSwMiLO7MMBrY=,4281518:zafFCBg4ekAf33REnFrmlhVuWfCMSQdMW2KKcFeNurc=,805332:a+xje912m+apyTE+koXLu7OdhdiuFJ6dKtIfeIJjmaQ=,4194553:iJrkHQvHuq5aqO/bAGhjXp099+df5ix7Yv5yy7QBGTk=,1474996:+fjZSfh9cEf8xv3rNe/tGADE7mU+PAv68PiU9c4YBWU=,1047335:F4XyS+jkl9vwNkV3IdljlWTSoASoQk8N+rcqxJZA1ac=,732398:/o8v2SdRA9OOaMkgi+7GESWlcWLqwgJF7hq5B4tCqnQ=,2590057:7+yQo8pvXVJ6FwxOdTjecHijPtrSCNQC0JF6uXNIbrQ=,620631:KYdUxJ5O4QMmL4EZPuQbgFe7ZvSdVnuJTdCvjhRvj38=,375862:KzsfQc5X5kCTxk3h+v0QAlS/MqKkRaGW62wcJckfko8=,533200:LSCS0Ls8/D6QU8nPJ1RR6sR/4JZbf/MpXXVn5LV2psk=,789556:9sf2kI6hK6vCyBBUAy2n3XJnPlu00ef0oo0Dkfu7hAk=,2533046:7dKoGD3iPJG94wu7K70jpqLK0m4jVky5ekS1yx5qIyw=,2589790:W/14SEJjLbmLk7pOBtF2VJLN5YmYjMJZRTij0ylKvCM=,3274009:BbakWys/wOJpltVH9K6N3T8QSnOLxDNF5xnRUpsnebw=,345918:gIYT3X14XF0TJFlRQTlZdxv24uQ/M6WAc8SpShoJmkk=,1129281:3elXKXvYE3hkp5cuHsQVJsX+UpbYD0/r+Ul8luWwnw4=,796057:mSAOLWzTdfpDDJXxWfULdWDZtiMf6Jd+RNijMLXViOo=,729744:gO9I1nwZI8fAnIHr63GnoALExYJdc10zYzZcNO6Y/x8=,4741876:TikknkBwhYOBbuJo2FoAxUFUtlDfQk5ztjTMhY0G7mI=,493322:LbDX1NrP1YgxfqbagLT3TvR1959GLrlKKXK4AOY+7yk=,687983:a8BPAnRvdYLNVsAfhIxKJ2CkVtejXTxXwKt2h1lXQgY=,348081:nNxY7AzbI9kTxcGE4wxJCgtr95HRN63RKFCMPAk2mrc=,563539:AHlCJ28EGMBZUH3NRrUQJcEMWbK5/BeCDYpcpgNVwJI=,4219200:GMQ8bYi1LtvuZGOxj64pKwPh08FDmNYrx8MWo187M8M=,3470197:yQtAuXl01RAjZyGCBiQc9WdhxMEfc/xN/Q0gGzBE8NM=,4684293:8CMLDOvu5E7JKXgtPJCs8lcryiUbEF1jWhsS56uMk9E=,4293384:JH7i+sGUe42LUlBalAnmQJFWrmV9InP/nXwHSjaXoJw=,4201860:445hX7GokOThxz8cxO8ALN3UpKfcq/OgNm0yIAVhu+U=,4211616:vY5rccVizfPnys++u9PLIqU/JaNr0UMF498g4ZM38L4=,322138:My0SUcLy/72uwSAqxcid0MSe+kbTuUoTuAzeK7cPyF0=,4216545:64+pEM6mj2uTxslYeUzAoRHYWZdZ4AdzEC6FDUD7fEI=,1162850:zwerSk6q5P5fI42sXyU6m2RUweYjhoV21sSyj5TRJPg=,470838:iH7CGRVQ2PCootGi/Kka96IeishdrQ8TIFPyeuH/dss=,4200136:qWGrDUqQVzq/sFvrdeVBPRL5QsiRB11d5akT2bJ4vkE=,615892:3YF17e3ywcwPSbTmy704ZMlhrc8Al11ZqB5NPiZ6bKI=,854358:JqFIPiBY6vxslkuxdZr46Ec+ADNV/CbS/M3rRUTHBWg=,526940:yVayQAVMn3yiYx5ycP01ABJErHGCNSWfg71nNZhmi7A=,1031955:RDijamHUpvzEni8eA5fXf9KFFi4/pzAvWhOQT5zEFA8=,908748:PCTVjVN215FQzOm2e+IOuq/G4xTyz2n1AMPJnGuG5Uk=,373614:jwuFvkV0XraSUqVWd6AU3+eVmJog1pYwOda+5vHdK8E=,299865:LgO82EHrs4CHrcCEEeBlDkLba9+NKyHCgUfUPYIGmH8=,1553706:5T+VFzTfDAVYmVdExJIu6WMXNzI89R50hNFKoOfUYgQ=,1549616:RqDLiy4/NVRCwll2xOlnjYdgUQmkpHVnHmDc5TxxO3Q=,415293:NTN+t1Dv3a50/6ABISBrvciVKQyHS3zJhM2fom4eXD0=,342262:lcRdpqPC0TC9Jejl60Lr4V0P717LG37iUJbUa5gFnK0=,923375:dsVY2yBRfc3VbDFIvbITEtjQnUt0Az2zw5giogP0ngE=,350302:LpGZ6OKLM7q1NtED66D+PvCfNKTEdk+YvrEi+0Wtv/s=,743145:tzg0GXbZwkJRnN51n6Wz7u6u2RMPehfeLruTh//eRjI=,1259170:XXm9IWfVLxZS4Y0m0iOOI0QByhgcT4MvDUwqzB2QaHM=,457196:J/bb9aeFngv785TH1IRoTVAYyy3cOqVvVlBieEpizac=,889425:MQzUWMNQetQp+g0pm9FxRb26RUPe3RJ4xlg0RxVgAQ4=,752163:/7i7nvD5F2Pka5ebwP3WMGeXO8Zh1HuFhZcjHlAB4uI=,351799:G/SLTQw+JJYSUrrMxuKFRRzn4zR4dPxhLup38QMLf7Q=,1219580:GoBbZ8tE1K3Vjb0egXFIJNBgDSqc/Et7l9ewfbB/s/c=,786621:ew9BYemymmelVl4JSXksUw/dv64Huzo185pLSL5fP+o=,683086:NdRzvs6TgOYtYVTH98FQsuPbu4kcmvED93MOB4Zwx5U=,494060:mAEMRLrPV/b1qQJLn2RUM8ERnzZtfe8eS/h2DMac/78=,350959:i2BgOPQXlMe+mFqmA9Tv75rIMfeQieSqLJBaI1asKn8=,340452:5ZOI8+YJyRMpsKPJh5ntWD4kkluRX4C1vR+gyBH+Gm0=,338172:q+tPcYJVC38Yg1y9ypmFvCJId+gfpgntd+2S6BCtQxo=,310933:s2J7XZA2N4VaDXQg2xIlCiJ3VyThJ+05iYnoYYUY7Ig=,296543:uSjQ6//D2Nz7JIgrEna73uVBzjdP8rabtu4USLofzvY=,296799:TF/NXLacYKM024a6cJhiH2bPbyJx8jYSaPTV+v9ooMg=,445939:PFZfosqVYDQtReSB5d1eNmDOG8sPpnFPEc524x06MCM=,307213:eLtk1Yj+Bf62KH+iHXbOYorABOpFdijngN9xQyqjTN0=,267770:kEzIAUymRdXL/ONK9vd8glb8JQQRtTVOBC2uEFeVMiM=,413024:wnKybq4MWN2ujwkG20sPMoIpGWbqApnfeqS5FLHYY+w=,456593:bMz75SweU3MS68WJ2xAkS6lOqhIbQybRdAr4ZZK+bO4=,305286:h05J11PRaWzUuWYgkqCJEQbL0VbJJsfaCqLV2TxsT6Y=,299036:/B5onQdj7gGDNLw47OjfbPH0g/OJaHzdtSR3SIbkZgE=,288115:E6PxVvN94ihnAo0V5YIDG0FdrTwQ6MmuTiU3T+GTdxo=,612316:k6Cz0TgJOs/WBesXc/dObgmSsKaXFpZ+BzfyzgnYWyw=,358999:do7vysDCfsd6z3NJzHHEjEJH4ZTMiVuw8NoZ+nX1Tm4=,582077:gEGv/Vq+hs9LiSUX32JGrFz9uxKj4U37Jdg5gGxavm4=,472740:9UvHwWjxToZCHuYqMvFWINytrZXDUBySTwVkq8XBtig=,287650:/u5+Wy3EI5GJlTlNsuov5j/CS3VI9EgyPMzGUfPOPzw=,612009:t/B6aX6aZOmYNVw1/EmFnobV6frln2LMSF5K0ndwS2g=,2605700:A52D/26pX32nwdIQIIAueVAQVnPJJ57arNU1olT21NI=,673623:qC4fZ4TBbHEwoXcidNBrjG5PHZDz+tUq1vHVFnr+W44=,432120:f8m95EmCoy/k64i3lISQFe2f8k/10+wQxOV1JD2Y1IM=,1394655:TQ/LuyRchr2fdYJrmEf97hPkHdeLwgz1whPpeTxT3rU=,4159201:lbyj8KScExyPHIHLLeXg4Ue+ghdLd776sd4nwANADhA=,544630:qo1H2vTHVWTeK29SYY8tUFTqm9Vv1lWzjpOqtWfVrrY=,3038538:yoqSvGlKDGbxNJvnMLnn7FTu5Y/TBd88pc+KUXfqzKg=,1407726:+eh3zx4Aal+t76yntAeF6WsFRH66MGv2unmI1mBZgAs=,2934368:Xr1IWEpt5t0oazZMdfUf7xk+YyDnlLr7k1QKrBqIjV4=,3102816:wYCrqCIaoEEq2aV8dOCCTOyNaRK4mZ6T8DWRKfG24lg=,1675951:nxuyZCQnB5Mm7+Nt3DAz5kXHFHE7NQUE0kRoOBJJ9W8=,549102:GjtTPvqHf9RA7IitFvepayxI+ZeFujbE/r5P2YsZS/M=,359601:xgtJpNHyARoi9qQ9K2tG0kF8PQACG1MhhwHkgE0gIHE=,277558:QzNLC0JYXPJwylZ99sp0ZcLJx4+wEIAM+ycWeXmVuCQ=,438228:azYJcA9cAnt4BQ1YVUlWpoymyklw1h2RejR5v41UMrI=,662042:9foQazI5wescSjTz3WwWloIEcqCO4Bai0ihQxaycUWg=,513454:FgzaJv2pwCW0RTaHyWfAbka6XZmlGJ36uQPioK+Lkho=,301870:V/XqOD9vXMTbCZucDxgaRLlCRCwhrn/X/MO/wN5aXt8=,299848:vK7+6Y8gWF9NPpV5sjegWqCJ7fHhBKx6zzy9Zs7R4EQ=,297199:HPvwlCHxg1EdTRsVCTkqmXi1QAOCLV2BOZCDOQ85TzI=,296111:kJTCcyHj7kABdg4dTFsy6SzUbcNem/dbXGleYRwJ0kQ=,559369:MZLhFlmXfvk/CFy/bDXK2oDmbkFj07XPWtn5+VX0NhQ=,474496:i2WLexQe1+JHnYJ7s4RqdKqhBkz/vXsBUkZVR40zHQg=,650433:zWNgcfzSC5Jjqhuk7H2knMsC9GPJ3RepB9LLlgxMmkM=,453343:ZYC85Uw5eeyoXdfehm8GTPdM5SIHOxTHQiNOkZs2Cv4=,262414:lIXXeYSJ367txEIQTJiGe0mELeplxbzlCV9GLe+cpME=,624898:3ypgUFZa6FqdkUcYtTeg8VA09UjUipXlYLwFyhaQZ08=,290786:B6UzAMQ34EsxLAzXJ3WD4E1WPmaxioSiQt9h2wS7skE=,350157:/IP8vg9e6o9i+j2M39GZJU6xCItBE7j7+ch8Oate/8k=,416593:XYeMcCKlnzP2FgvpXBr/4HqYhPC0ERKbAZxf9NtQdp4=,350945:BJJhbr27f4ZJfr4OnoUXIUFMxoJJG+KsP8kgkxNZ2Bo=,400235:53FnUUCwQPxhhoRVqPN3VE5T2dzBvfQ/dsexHekEzUE=,421389:YUvjbYnWqmBb+gu7zCF74HZIdMUDrL/CShfx6ldmdT8=,267277:704nbddKQ1FDcf4puwkNILxj7bFh45unLLcb7a+NS3s=,1505067:4tx9EJfxlLWhx/HCDil2CsJrOjGdfcSm0NAJflhB0vU=,4225344:R3mSnfzwD0kGP6qPHSl+6xkqi2rzldifJaq6lZOFZhQ=,2302105:BxxoxkbK+LYA3BhyHq391bUlynFqC9YuXHPYC0CAU2k=,1301574:wXBinkp/Zabbrm5HZM6yzDRCj5mDV+DnLVB76ghz6/Q=,394918:hVDyDfgJ+CtJP91XkOyGuoypBslZY79OYqj5wGS4mFg=,2446218:Ezah884CZqKiCLnvN8BxJ5qPcr4RVMKev4JdZ945REU=,402512:CiZU3odHVCdvSbTfgxOv5NLpztgNVSN1SEt7Qjo17Lk=,1027684:pAWDMIAEL1JGqRBAe7alO9jzJsIJNHrEzH/Frd6fT6Q=,375577:1jhNsKpK16Ng9Dv3vLcxblvP1sQZQphFgUg+ABKvWsI=,317999:Ah3inZ0c8DpDdX79Rk2Li7auINQt9ubQ4hOXZ8wZmiE=,285991:8iiC0E+2hHE+2mBnZpjn4XhDaBGg9Cl3HpB0hHAsr0k=,491538:tdz5DAodv4acvR/syXB/Yq96wSYcIERKUs0p00g5pVo=,1078757:/HnWdqj2HFOngDVXqB7bX+8ChohxSOCHr3h5LiY09P4=,419367:D+MSHIPHJF3MWUaksFckx0MR39iFU69c79UTVO4L5TY=,277713:5fWn2DoyA/ZuupnzjqsoD1iwLGtwsk32yxLTO8n3hNM=,571503:iM7xK3grXBD5rV+Tff6yJxhHZxAZw5E+Pv/UM42jboo=,387104:cQOGp6yirJfGHTJnKglglb5WODdSVWiqNe3SNrc+2RA=,593285:iisYXy86pUARIspPYDptQlSshCNr6i7i4ycZGMuhn8A=,281010:cts9kVP3lTPhrdIdhWerESuY+RsAXXracp5iNUPfyXE=,291118:NBCB6N1G68Jk1DudHFWtjjEdNomr1m45QwZYhxj8bQw=,887043:QTkzbKyFoHLwuCigIliNNfp2UO6ew1cvoaiVg8FE2b4=,566522:P3WxLlrusK7EE3CuOZUf6zhjXH4DKeb3LV1yfedmjOU=,4195674:j85JobAgkIcVmz1ov2GZqJvROklVM+ZiQYCCscdqeZQ=,1917397:5lpydOwCpQ6p+bICm324Zyl4kMY0I3wt9OalU4C33jU=,4953544:9i59OxswJx3fi2aF5jcEoZhO+8kzwwkMG7y2tgpmyu8=,4883571:LZUEru8AXAfwxg5mSYSB7pAbqOOPpIp17EQOeEPaxoc=,5211707:PFfpZL+PtISyGsrqvXvo3FjIYzuL6fFJ76vh8DmVxDw=,4526007:A9qKT4bFvdlCBXk0xJtDN9vWrqM7NByIizzNjKSqczE=,4259362:INAWGljz5bHiiiiy2HPGZRgUlsynqgnb2aZelWiivao=,4528624:HvtXIObSBYALWnocuCYFXDpWW2sq9AHNAT7ecaasQ1I=,4829715:b2BmgCMtoNVKgj7Y7PeV1ritYw9cKJVyX2hUYzhkXDQ=,4545613:W2GCSVabfuXE0UGEvIuVOHiI5pC4i6Mp2ZsH0quXyI8=,4722356:AuAc1zHcJj5e1N8bisZNfbC17sS/+0Z/0/eLqkHC3ME=,503252:cnUDq72/iywZPGgVuIVJMmojdZ6jQW2bsX2g0B9hHkQ=,2732632:FyNec6Y9a/vEKbp0xonRb1roF1ppVVavSEBMHhlugSg=,317893:QYQWgJoSj5c4yKOX3QW8Tf0w9QB8IV5+kilN6nKpTCM=,2395369:pSJfFV7wBDQqD6Bpk61A7LkHkHUA9aF+TJHXHQMLX1s=,2025248:oU4Hl3dSKbL7hlpXhXBu1zgWsd0eqPQtKO/4gzvjtek=,2069949:ZjUTF28GnGsr4KZzSlzWwYPP2mO7HMg96lUPmcUFl4M=,1101370:HHPmtHXVBhb9W104z/5ldSBrkHSBvK4O/7ZxD35Zk78=,609952:vaSyyz9qEZDDapuHM2okpsG9bE6h9qIae98mhoUMz/Q=,959674:e3uBMxCeEPMH0epdxz7RJFl8Dt9hR0FGoZnDQHqNXvE=,2924673:So4oYP3lZuCpue3mLq8xYbLBbMsdsE8WBfRtIvSpDtQ=,319585:wKp1boe+K7iJjPkdJxLRItIExdzEva7I0m4UfOSYemg=,289172:et39qQcDVknYkrhshqHMk/GeZK7vzefyBnKdjDNu6Is=,440319:W53vHfHoQabekooym7xMEcoGn9yI5IF40QdhUdDUSfo=,587502:J7nj74p/QsBjzL0XQ9IBVo/IsNsUqxYgIYsil74wS+E=,4213765:Uen9FzASn0mh/oVzYG4ghnOXi9NgIxoEyk4/v2s4W6k=,567267:uungRmnJqmG1YmNFtI/cumImoNaTZhn+e3114R08h7Q=,1719458:T1h84LUxDdUd5EdSew9WkXpSRXBjk0OCejQ7XUOnAEM=,357845:sANOY/KvbCwJ9IOdgqRKSDPHgrUj/El+BYCTQbO+1Oc=,2252664:EE1vhDSdl5trPR3/ovimnF825M6rChF2vWfrjBXVCE0=,1126789:TkLbwz8/e/F0TMcdAjJ3CW+AlPNFwQgIo5BA/CxKmvo=,277532:Tei3CTkkoB7z7jzWa7N/hwJWuiFT6xoECejHgQkQTDg=,723055:N6Mo0BufDuNPM+rQEHL1Dbf7kvQpmTkzGVoBQm9HjKk=,520039:3JldLJq8AfndIOXqxd0O6N/WSBGWOll1+Kiykl82+VA=,270599:JzC339HTzEMv3QTDXEdDB/hGlse4vPj2zKWifd8nQAk=,376697:aW8GQkLoBTlAJO81JP7MgRf2eOoKesI3CX7J1bKR7Sw=,1272505:BR1jkOUYP5mIa7aIQ3vVqpJBkIaWOp7fK79rscmDdd8=,423788:b9Dhc8+Rh6h3YRBj+6WXLCGLPT7klEe3GjpHWOvXVjs=,984442:XUSyei/1BRjfnsSepQkNM7a9Mxn9uMv0K69O/6FGUkU=,450275:vWGaDBE2Qi2152NdgPJ4h/i/klJcobkxiwB0YtEBorI=,821456:hlF3QXQNf+nts7PZzjRJdjT+dm4ld69ZmUMtHO5YWF4=,2850051:K9Rhc2sdET9xiZFjxDLMhaaIUqWIkwi92zgFCqw2qjY=,405192:2I6SSCivq1x/IzOtQP0CDF7tXSQdZ+3oua4kpNoWClE=,872355:uNYMf+Ctu2GhcqIUKG8YHrri3miFOpkNc1FE0fdLyCk=,360191:FL7jsVda+hGgX0RewO5Uwu3x6nnQIyqy5MNXLBYWf8I=,1530441:lCanijxTfTXQqmtGVQGG1szC9k5k7W1oekImWHJIEVs=,332409:bKHaT/FdKX8/bc67A78EQVM/n7RE7yV3e5TKAbyAv5Y=,878366:v2wwrjS9AQMRHz47RHD9CqEFE0XZfwPInV4YhTGTNE0=,369624:lFbtuPk6KlIRlXV+2J7UKgHLGDENrnDk+A/38JQUajk=,262622:siU6WoN87EDO40/lFmet+kyoXJoiWzeguiztMQHyxdk=,842670:g1XO2zb5Qeln+M9bhSpniO6Rt80aHBD8Whukax4fP4s=,501417:xZbGvb00nlUJ0U46qSri7PW84/Vx9VGt4gmeTXnwUwc=,391147:OsQJa60IyNbkQ2gfJCayMYhX01VIgeAqdjIDWKKPy2A=,991283:kZ+RbZOafpxWEqcugD1giiaxpGjj6YajEhxnFAUcdq4=,532168:bP6qLUGtZkwDg8NxbJMg9wWuIN8PuqLblFKcGExCOsg=,653851:WpIh43wqDE8mqnWX5on5qPbgfQC1/1VZhc/3JLbiAJo=,489554:F5Eh1M5Akr12zA1I1Lxk47GCH+pTK1KSQzS8/jrL+fU=,467301:N7AEdZnHDMKYLiUnrgO7sSv9uYs5F6t1eI6xMnVYpWY=,318581:yKeZG2iOXptmtOr0tEBdqkPsB4f2FLzapTGhhNngBqc=,370200:A3RO7WBDkxj3PLjOd//d54k1Ao5fHfaVPVPhnMfqewg=,756719:JGePJsH3gJD2F2vwsdvuw8REy1DV8sKdO9l42/GCE7s=,345144:iJCeWAVkAo2Fi6kKOX/MetAbhT5qv/H2WR4xzPJaPZI=,568258:gqhIn0fPTYcFhDcguUEtFBCXA5PRhQ/O/P/Q05g5rE4=,2730560:O98Gx2QhnlShEV2bnPi1NVkFBVv5rZwIO+Y7tyP1tTU=,411631:yuJf1QMGG+cM5gHh8apFyoqHfVPJzUbUOmwjVOMv9mM=,538536:mna6XGEbamjZD/gsbVMHqujl2s8Nn7y+dFH46NDYmjA=,568632:JzCwC5RhP/aAeQytVF32YXLyHrdWgtZxrteU2uN4pTg=,1436884:nlHD6w8U6MHIguNWsrW3qZEV8tkhSKVbqhbRQFOc7hQ=,1094384:Ii9OV1D1Frb38uy2Cuw8W5Ld5+c1DLBc7odHV1FRxno=,368642:669KnCE0PPeqKkb44AzHdhCGtt/ThInQlKveopxXDyo=,280771:pp+tc4vu49cb3y9DXrjw57dvN++fqYBOcb+pd+6PFM0=,403634:bewAHjUHPULd9XjBxS1Sj8wvAodTBUU/Y5w6lNbg4ww=,2422534:MW6tWsoDh/88Pa5pVqG07DeVYSLMzHpQmmnU8ZN2T98=,536956:4kGXXlxDBdNzzYqg6iHKivmmDdM9ML5h4nCBzb2pBn4=,581282:czkU7yyLjH1Ss89Mxn/6tVnOaSpkDvvp8OQ7IA1RIYo=,696392:aMbCQADZccqtAuVLsco0XFPlMSHbPLHOdNlKHMSHIt0=,532687:E1naZ2ln/r/Le7hvqD5BvTBpUp16/POXGpKI22UIfHk=,1620535:DE++bGW6hsJ9iiOq3/oXkx2yHw7I46pm/ikye+UU1o0=,4304761:iqKiR2/p4OI+gayXk0/sKOynldT9CgLYRA08NZE1PhM=,642962:QKjez09b/EjaUoJG+3P1jCDr3HGoM2HKzeMCJJ8HjdU=,982992:dYtzZoMSgahQwmY3c+MIQ0APC13Qsx/t7Q9PLCn2UOY=,473155:YOAfTjAO5z/349Rvn1eFdYVi/Vj/MYizaLWPyYiGOn4=,443422:HB+ahlsLGIpY7ZjWjwD3hBFHUZ8LS+CWV5Epvn8FhOY=,726451:wNJsCODGEmbRv9zkQ0O23mXIOER5ut2B1p1rbO0Ui7Q=,1490621:LC1iOQWwNj/u5p5/oNJ4tgJjA3mwmkPJY2obQYDo4R0=,927715:M34hk9UyK6fXqplhbOGwcFy+i2DRCDheFP6MlQc641Q=,319424:uXoQhoNm/IPHjMF5UHv8v9/2RT73hF8aWFjS05q4SUE=,293037:TUdUqPob68XqWUwlLZK+p6uPcEHmppHyCpGJHewQoI8=,781509:/2FC5iCSSD1ANEEfRJgfJoteuHUfOKLrRy+Zws6WSe4=,3311778:NOFsNFQHVJsSd3F2Gb2b4pZ4c7KrsBZzSPKsMS7dJ4E=,1065811:N4EEGX8gzjcRQiW8HrYWR1IjRxp3RmceNFsbywUbktg=,1450199:xj55zP0fZOdE4wKmT+wrBHSrOoREbTK6ES/SzqUHM/0=,781900:erWkahs0Dfgp/4dPH18LhVZbjeh654sRMg+B0vkulNo=,4254456:3c2fI8NIkuR2xMPUA57bQVdBlkRRJbQYnwjveVa89D4=,1037621:oNS3Jisqadfj/80NXr8brHXp5rU5y4+wFjRZ8cY8Fkc=,1548106:gyrJdNQz0BBoucotddTZon5tlt1L5Ep+22IyEggnwbI=,4204429:S7rGMNumxo1OesORB+mLzLVPezvFcMKoD9fzVqoQd5Y=,875397:7qLIFEEZ0SRo2m42z6+642x3Z3IDodPS3tmd/mYEA8E=,3154306:BQ4DRm0ssmx8iLN1VKVQkhyesMmXZrsPRfYNk4gsCk0=,4353803:WPP2XsfiWgPH8LIg4sWWiRQZFR18JUBzbmm8vdXSXJw=,1786306:NOVdjFNKuat2/bgAHvaKFbVsDHoIWXtUJqM29mjdKFc=,635532:O/tFvJkE8gxC/RkFc7qgHZi8iEeAhXqWTYKJvDt+a0I=,4209014:CpClBlprVewFfR0qsmQRO20AjDAGZRKxwkTTnvrrokQ=,4223066:3BzKjxhR2coaBkUq28aRzEiN0/lWXA5T8N3J1B7Jykw=,1232022:lPCu037NzPhguinQEubBVOsRSh6Qa7LAwKiTbK71kVk=,1482654:FdK242kRMTZzLmhI6I+5ELU9emp3UMjrsiPUu3lwHiY=,4334639:WaRFjBp/swSkQUaGmcwBNWZ6/I098BeMIolIW00P/KI=,319809:Ek/muJb+G1EdJ3gK7wcNtkqxN3A7OfutTWoZqAKKIeg=,4324905:g/AgtJRmriXWSK29ko1sIqcgDk4tS7kKVlptccDGcxQ=,2012365:rZa+Yj6fdjbs9aJpHXAIKQfnGqklkSIMgTWikwScnrY=,4282018://gDeiS0r9zgfeBx4Efl1jCYJGCcPtYN84op4PLK7Rc=,567981:U9OVV2Y1P8PtKPeLU2WlIACwV2KgyZ5lNHZv3/wqwPk=,4272827:dhhTV7fqNXLrk2aNGNEjOiL3sUDD4ijAWAvMgXhAF6E=,2891635:G/MF32ePIzgt17MMxfQeh7PSy+31VkFljIM/7oL9HZE=,928905:QADHpQEbIO4CadSaheXAgC8IBi9UXLQ893nP+dI2VME=,1507963:SVjc5Ggrefu+iDhluBi+Yq3wPICB/W0+H80trZfGkdM=,1580477:SVLG2DMRlX/iUYe7bDx68H3rULJfLSgogPPerWxSu+I=,1240895:/bEY49q5062Ebdhv9JsxWCqjb3hD0G+C4NtHAb1Iigc=,1072559:Gr7yy3RPR6g79/aBZgIXijd52WxhW0H2M4ckddgNzsc=,883594:Vu9j/NvedYMHzFxQ2qJsHvRERQm8POPCprXzhsXAEfc=,2864872:hI6B5i40WzLOtMplVAzi4kB3MrUnJwYKRDo6efN+8vc=,859282:gnIXzL/kauY8n9M/Eekt48giibd0//cvxcq0e75d0Wo=,342299:159wyF0jj6QOtW1sx2EBXtwrespgpzDemuYUDh4vgfM=,270342:wcTJnSPL3sZegUrHUQOpkHvfrCa4MnorbRBDGKUV9Bw=,451628:cSLNVMF1tBjfk0GIAf0XAEcSxShnwzT1itE00udcS3E=,2772340:xkKPp8jpcLrMjAzh28OMPn6Hq6LwtHCPr4o7IE5gqVs=,409933:II7FgMSzCOFvmL9jC9pjbxvo7s7HUskWBEK3twNKZOc=,1994916:f0+hO1CbajNCjI3rGW9V51oARhhaXt4bQcOsFCRCQGM=,709012:/ZT384UJhDaROfBAfuiiglKZW3nlgAK9m5PCFegf1pQ=,587677:nky3ZSRJjKQaqA1dDF3MawIlLQ4tONP3oCSy+mCvvew=,424372:mQ2QwpVZigFKo8GaFj9DYR/hRjH6GdP3Y4BCU+9BpnM=,426893:WwClXRBclnRtjl0O/kFdVrTJv4vgm0kDohFKGG2n7Bc=,592858:i2A6RcfjnMYw1O+15eoslxRejUNbZZ4sfnnUOC/r1oc=,1527055:2XNau7WXLEtMOwPG3tAyeChOLuz7lxOWKYfjr6l5BuI=,743185:ES+koEJ1U9R9C+6Nv+0Hw0ePyLPw6PHFsrt5/R78pZo=,431844:NTiVvlJEx0RKaGS3KCQLNeTpMngOTj8KiJMqq9CSsuU=,1558951:mekPHl/o1sG7OCmmS884U6PpL8v2My+kg0iEWXb1yRA=,652395:6WyySCYqMUY7wWoXes9i+suucX9d7Sa3cZbu9SuTypc=,1037525:K8kZ9ty/Tj9uSEDZv8btUqE6gzSXDGD2BzJ12YQIX20=,675502:oqyIU+UCo3Hu9UHz98Gz5hNwpuaEX5VmiDUgTaVUi/g=,629213:ms4Q6/Nutkj0MtIcSOl/zZTXVBFr3jidklEgmNXWezs=,361897:o/8rAlD34QmfX5XA6/nexLGGBQvhp6BynANhkuGOm7Q=,321785:AOG8HnvEvmSxsuYuWoqxmdZoQURqjCOJDmlqu5GW2cw=,1784269:P8m0SKsZomUycH8yx9EQwzUT8ddybEXwG/AdRoRPKRw=,3919446:zVsA1mWu0b4f2TS/x2BUh7E+uAjOhuL9fQrjJ6PfkDk=,538241:7kll4zDeut01yh0xN6iLHTfX+utfOo4XVcpwyEIBXX4=,313418:ZR7Q/wE6fxoienvJdoMtHukWySAhr17bOaOB75dwf1I=,293780:5rY0DyakG0zKLECL9JF+F2s1nXQ77DTtkjGIR3L4Qco=,264605:3PeRDJ6QcxSrvMSpAnRFcu4uRcm5BbA/a8qhKAjDrxs=,295417:MGbXWLJPiinDpEBzG06SqoNb/D0WaCJw66lknMU5m3c=,417763:0I9VWivWdCmi6hcK1DXTdEtu//5qyynsd3cl25zSVoU=,1032079:Z6/R7+G5hPqXkBpIzaM6yNneYy7CMl/fwlOVswpR/zM=,265004:3oUnRSOk9sVqBZVS2iMSLYAB0a9xCL8GPGPFt9IqbUA=,592451:K9m/pChUV99+FUzlAidFMj7TumIkaUusxPCP1XLtbBo=,327913:ZseP/XjYPikCQ7xCL5r06QN/D1XwaadZ7xrlmZBMR/Q=,282934:p7rN9qTTRJ0CBQeRPNHzMQUaJ5xNJ/ZDrRR3sCzhDWs=,349349:OSWi6rjpju37PVL2bfQWXno6NbIX9qtebd482GigUpw=,394401:9MWEp3geSRAQuXJzVqbOEGmPEaZa6F3ev7eet62qVmM=,548158:kynIE5urGuUE/HnbsCkIGVKqh6KVu3CcrTb9U8jkGd4=,275999:UVwD2G2V/qcr6miGJMdsw5M4BJS0DcjOlv7eetZ/vbg=,307194:E9PAqA4v+LnYY7vvCirT5fUwbA9eai6SH3qYZ1KjFak=,442848:4iiqZ/2Ebpn0nCjsffMJwMs2dADcEn4HDpFIzY9GQxE=,388924:enhB+3XMXNIOsaCY7KL7GGGaDuYUe5oNgWATMfpcDHc=,287687:2cqbFDnHCvoliXPYnDqobD7aFsk0F9sA/d+sIfdGve4=,541466:/3E8lJhMg4aA5jds6gwhatQOrnZB9myoMBOvESQZJ8g=,263311:Iu521z4iDFjr0h7/dXEwORocei6RBPN0SZrt0uYmKFQ=,265765:vC4f64u76H0Pr+qFKTC080BSlAmZSO2Jp+vgQZOAU1s=,636108:l7QFfZc1AnmcebAtgho8uoqoUdOu5TwOltla/ZvMdvA=,455180:e9TcsY5eFGbwuYoPl0VNcpkcqnhDKTJUw04xEsMw2wE=,1428904:+CPzsCs36J9iBih5TaUmLNOIIXareepiAZzWlYmTVBM=,391919:bc6AoeFjs4Tpg6Ruhg8dWr5WCagv9mnF6cFkjpNtWlg=,321014:N5T8yWXWpi4qC6jl0r0VbnAvemsvLk7LSSfbhG1Rh+0=,363477:QuTwVUrLHbey1lws+MVIxRlKfbJCvU+4mX1SEOAGywU=,314172:yWEoJriyw+ZVKbDv5TntQKExu6nCGr3xEtaEqy2pS84=,275876:6b/YECz4Jd7a9KkKn9ZDRbP8FCBMmTyvERbYOnRZ40Y=,373949:DIKtbGXDveHXBZxmvDbV+mZ2HOJD2tX7smKmob6ZH04=,570752:HiaLkn6s1WcgMnv8xwkLcZNlS1j8DXs4ZH36EilEqRA=,265260:iEhjc6ReplDmfqtoK4KI/lHJ/aUXuLs6rxvqh2XVuwM=,612858:XOKl8oneyO3XddC9lS/t3BUhrrh9XTCUU7XhzV6cOyA=,366230:27szW83JaPmX/wabiKT4ExVaaipHHOR2LThQBZrzckk=,649853:6+xLLXD0xl51pvBjMKL6RNCFiCrJFF5sVycGa/F6gEY=,305688:PHvwZ/4MVST5yhCBYSwwjoVqieGWUSYs8GhhQhJc9aQ=,322901:VkkdfSx9d2hXBL/uYEURSJ15mGTBVt1o4c6f+0OgCt0=,348835:wfx7XDCqRsCb8enn0QWDxo/XrtwGaXaAZW0CNhyjjfI=,506530:IxLjKkiL9t1tajONIHNCnMBaHw73LISq1hDH7ysEAcc=,481612:09A8zReXG0JUJrYdTJOqJeO+RRZsbAkEwB20CyPa8Hw=,298959:WsiAjxjQK0HFjZ/UEi+d0DpW6FCU5jVYEhRjrOx9jYw=,279500:osi1csD2qOkDJ5HqecxlN/g/bF06AM+HmpkaHKa8B5c=,141549:3JiiXv0tMIP1/SQiZah3BuzNmNn5+bYenzInCnYdBHE="
+   }
+  }
+ ],
+ "noticias": [
+  {
+   "titulo": "Bem-vindo ao Launcher de Astrea",
+   "data": "04/10/2026",
+   "texto": "Este é o launcher oficial do servidor. Ele baixa e atualiza sozinho tudo o que você precisa: Java, Minecraft, Fabric, mods e o resourcepack ASTREA.\n\nÉ só escolher o nick e clicar em Jogar.",
+   "imagem": {
+    "url": "https://eldoria-cobblemon.github.io/eldoria-launcher/arquivos/ac/ac6b76eae05434f3351f6b2469d45bff7cdd941b2bf350af1dcf406acb46e165/imagem.jpg",
+    "sha256": "ac6b76eae05434f3351f6b2469d45bff7cdd941b2bf350af1dcf406acb46e165",
+    "size": 335983
+   }
+  }
+ ],
+ "resourcepackCommit": "ea459fe70cd96c21e7fa56cf4014e7f148b18e69",
+ "modsDaAcao": true,
+ "cofreId": "b85e31cf074c02a9e4df40bac189c3da0105e2a8371cf90c8888218e59056186",
+ "cofrePack": "astrea_skins.dat"
+}
